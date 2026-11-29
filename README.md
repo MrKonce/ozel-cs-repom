@@ -19,17 +19,17 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Genel Durum & İstatistikler
 
-- 🕒 **Son Güncelleme:** `29.11.2026 - 07:51:21 (TSİ / GMT+3)`
+- 🕒 **Son Güncelleme:** `29.11.2026 - 17:50:34 (TSİ / GMT+3)`
 - 🌟 **Aktif DiziPal Adresi:** `https://dizipal2162.com`
-- 📦 **Aktif Öz Türkçe Eklenti:** `88` adet (Tekilleştirilmiş)
-- 🗑️ **Elenen Kopya / Yabancı Eklenti:** `244` adet ([broken_plugins.json](broken_plugins.json))
+- 📦 **Aktif Öz Türkçe Eklenti:** `89` adet (Tekilleştirilmiş)
+- 🗑️ **Elenen Kopya / Yabancı Eklenti:** `246` adet ([broken_plugins.json](broken_plugins.json))
 - 🛡️ **SHA256 Hatası Engeli:** `Aktif (Transfer Uyuşmazlıkları Önlenmiştir)`
 
 ---
 
 ## 📦 Aktif Eklentiler Listesi
 
-<details open><summary><b>Toplam 88 Çalışan Eklentiyi Göster</b></summary>
+<details open><summary><b>Toplam 89 Çalışan Eklentiyi Göster</b></summary>
 
 | Eklenti Adı | Sürüm | Dil | Kaynak | Dosya Boyutu |
 |:---|:---:|:---:|:---|:---:|
@@ -54,7 +54,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **DiziBol** | `v8` | `tr` | TurkSinema | 135.9 KB |
 | **DiziBox** | `v26` | `tr` | Feroxx Kekik | 30.7 KB |
 | **DiziFilmIzle** | `v8` | `tr` | TurkSinema | 136.0 KB |
-| **Dizilla** | `v97` | `tr` | Feroxx Kekik | 35.1 KB |
+| **Dizilla** | `v98` | `tr` | Feroxx Kekik | 35.1 KB |
 | **DiziMom** | `v64` | `tr` | Feroxx Kekik | 34.0 KB |
 | **DiziRella** | `v11` | `tr` | TurkSinema | 135.9 KB |
 | **DiziYou** | `v26` | `tr` | Feroxx Kekik | 15.6 KB |
@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **WioSpor** | `v59` | `tr` | TurkSpor | 826.6 KB |
 | **YabanciDizi** | `v9` | `tr` | Ripplay | 46.5 KB |
 | **TRanimaci** | `v19` | `tr` | Feroxx Kekik | 16.5 KB |
-| **WebDramaTurkey** | `v10` | `tr` | TurkSinema | 137.2 KB |
+| **WebDramaTurkey** | `v11` | `tr` | TurkSinema | 142.8 KB |
 | **AsyaWatch** | `v3` | `tr` | TurkSinema | 118.8 KB |
 | **DiziWatch** | `v12` | `tr` | TurkSinema | 108.2 KB |
 | **Konflix** | `v1` | `tr` | TurkSinema | 110.9 KB |
@@ -94,6 +94,8 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **One Pace TR** | `v1` | `tr` | TurkSinema | 110.3 KB |
 | **TurkceCizgiFilmArsivi** | `v1` | `tr` | TurkSinema | 106.6 KB |
 | **Wfilmizle** | `v1` | `tr` | TurkSinema | 116.2 KB |
+| **DiziKorea** | `v41` | `tr` | Feroxx Kekik | 23.0 KB |
+| **Anizium** | `v2` | `tr` | TurkSinema | 128.5 KB |
 | **AnimeciX** | `v21` | `tr` | Feroxx Kekik | 25.9 KB |
 | **CanliTV** | `v10` | `tr` | Feroxx Kekik | 20.0 KB |
 | **DiziGom** | `v3` | `tr` | BTVault | 24.8 KB |
@@ -117,7 +119,6 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **TRLive** | `v1` | `tr` | TurkSpor | 12.0 KB |
 | **OwnedSites** | `v2` | `tr` | Ripplay | 44.1 KB |
 | **AsyaAnimeleri** | `v1` | `tr` | Feroxx Kekik | 13.4 KB |
-| **DiziKorea** | `v41` | `tr` | Feroxx Kekik | 23.0 KB |
 | **Sinewix** | `v5` | `tr` | Feroxx Kekik | 26.1 KB |
 | **TRasyalog** | `v66` | `tr` | Feroxx Kekik | 22.6 KB |
 | **TurkAnime** | `v14` | `tr` | Feroxx Kekik | 18.6 KB |

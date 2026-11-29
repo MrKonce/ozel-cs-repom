@@ -717,19 +717,19 @@
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v97' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v98' seçildi."
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v97' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v98' seçildi."
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "BTVault",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v97' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Dizilla v98' seçildi."
   },
   {
     "name": "DiziMom",
@@ -1221,13 +1221,13 @@
     "name": "WebDramaTurkey",
     "internalName": "WebDramaTurkey",
     "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v10' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v11' seçildi."
   },
   {
     "name": "WebdramaTurkey2",
     "internalName": "WebdramaTurkey2",
     "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v10' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v11' seçildi."
   },
   {
     "name": "AsyaWatch",
@@ -1282,6 +1282,24 @@
     "internalName": "Wfilmizle",
     "source": "TurkSinema",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'Wfilmizle v1' seçildi."
+  },
+  {
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "source": "Feroxx Kekik",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
+  },
+  {
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
+  },
+  {
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Anizium v2' seçildi."
   },
   {
     "name": "AnimeciX",
@@ -1438,12 +1456,6 @@
     "internalName": "AsyaAnimeleri",
     "source": "Feroxx Kekik",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'AsyaAnimeleri v1' seçildi."
-  },
-  {
-    "name": "DiziKorea",
-    "internalName": "DiziKorea",
-    "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
   },
   {
     "name": "Sinewix",

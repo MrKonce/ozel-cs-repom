@@ -444,9 +444,9 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_Dizilla_v97.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_Dizilla_v98.cs3",
     "status": 1,
-    "version": 97,
+    "version": 98,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
@@ -1102,13 +1102,13 @@
   {
     "name": "WebDramaTurkey",
     "internalName": "WebDramaTurkey",
-    "version": 10,
+    "version": 11,
     "description": "WebDramaTurkey · Asya ve Kore dizileri, Çin, Japon dizileri ve filmleri tek sağlayıcıda.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_WebDramaTurkey_v10.cs3",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_WebDramaTurkey_v11.cs3",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/WebDramaTurkey.svg",
     "tvTypes": [
       "AsianDrama",
@@ -1118,7 +1118,7 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 140524,
+    "fileSize": 146269,
     "apiVersion": 1
   },
   {
@@ -1261,6 +1261,45 @@
       "Movie"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_DiziKorea_v41.cs3",
+    "status": 1,
+    "version": 41,
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "authors": [
+      "keyiflerolsun"
+    ],
+    "description": "En Güncel Kore Dizileri izleme Sitesi",
+    "fileSize": 23562,
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizikorea.vip&sz=%size%",
+    "apiVersion": 1
+  },
+  {
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "version": 2,
+    "status": 1,
+    "fileSize": 131591,
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Anizium_v2.cs3",
+    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
+    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "tr",
+    "authors": [
+      "Wiojelt"
+    ],
     "apiVersion": 1
   },
   {
@@ -1715,25 +1754,6 @@
       "Anime"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_DiziKorea_v41.cs3",
-    "status": 1,
-    "version": 41,
-    "name": "DiziKorea",
-    "internalName": "DiziKorea",
-    "authors": [
-      "keyiflerolsun"
-    ],
-    "description": "En Güncel Kore Dizileri izleme Sitesi",
-    "fileSize": 23562,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizikorea.vip&sz=%size%",
     "apiVersion": 1
   },
   {
