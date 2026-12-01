@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Genel Durum & İstatistikler
 
-- 🕒 **Son Güncelleme:** `30.11.2026 - 20:56:04 (TSİ / GMT+3)`
+- 🕒 **Son Güncelleme:** `01.12.2026 - 11:16:46 (TSİ / GMT+3)`
 - 🌟 **Aktif DiziPal Adresi:** `https://dizipal2162.com`
 - 📦 **Aktif Öz Türkçe Eklenti:** `89` adet (Tekilleştirilmiş)
 - 🗑️ **Elenen Kopya / Yabancı Eklenti:** `246` adet ([broken_plugins.json](broken_plugins.json))
