@@ -1,5 +1,11 @@
 [
   {
+    "name": "ArcanaDrama",
+    "internalName": "ArcanaDrama",
+    "source": "TurkSinema",
+    "reason": "Kısa drama / spam filtresi"
+  },
+  {
     "name": "AsidbDrama",
     "internalName": "AsidbDrama",
     "source": "TurkSinema",
@@ -204,6 +210,12 @@
     "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
   },
   {
+    "name": "NetTV",
+    "internalName": "NetTV",
+    "source": "TurkSinema",
+    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
+  },
+  {
     "name": "OiDrama",
     "internalName": "OiDrama",
     "source": "TurkSinema",
@@ -244,6 +256,12 @@
     "internalName": "ShotShort",
     "source": "TurkSinema",
     "reason": "Kısa drama / spam filtresi"
+  },
+  {
+    "name": "SportsReplay",
+    "internalName": "SportsReplay",
+    "source": "TurkSinema",
+    "reason": "Önemsiz bahis/yabancı spor filtresi"
   },
   {
     "name": "StardustTV",
@@ -288,6 +306,12 @@
     "reason": "Yabancı dil filtresi (en)"
   },
   {
+    "name": "WioIPTVPanels",
+    "internalName": "WioIPTVPanels",
+    "source": "TurkSinema",
+    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
+  },
+  {
     "name": "WioShort",
     "internalName": "WioShort",
     "source": "TurkSinema",
@@ -304,48 +328,6 @@
     "internalName": "Youku",
     "source": "TurkSinema",
     "reason": "Yabancı dil filtresi (zh)"
-  },
-  {
-    "name": "Deokwave",
-    "internalName": "Deokwave",
-    "source": "TurkSinema",
-    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
-  },
-  {
-    "name": "Arcana Drama",
-    "internalName": "ArcanaDrama",
-    "source": "TurkSinema",
-    "reason": "Kısa drama / spam filtresi"
-  },
-  {
-    "name": "Net TV",
-    "internalName": "NetTV",
-    "source": "TurkSinema",
-    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
-  },
-  {
-    "name": "WioDB",
-    "internalName": "WioDB",
-    "source": "TurkSinema",
-    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
-  },
-  {
-    "name": "Sports Replay",
-    "internalName": "SportsReplay",
-    "source": "TurkSinema",
-    "reason": "Önemsiz bahis/yabancı spor filtresi"
-  },
-  {
-    "name": "Catcast TV",
-    "internalName": "Catcast",
-    "source": "TurkSinema",
-    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
-  },
-  {
-    "name": "WioIPTVPanels",
-    "internalName": "WioIPTVPanels",
-    "source": "TurkSinema",
-    "reason": "Düşük kaliteli / eski sağlayıcı filtresi"
   },
   {
     "name": "powerSinema",
@@ -612,6 +594,12 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'BingeBang v3' seçildi."
   },
   {
+    "name": "Catcast",
+    "internalName": "Catcast",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Catcast v3' seçildi."
+  },
+  {
     "name": "CizgiMax",
     "internalName": "CizgiMax",
     "source": "Feroxx Kekik",
@@ -756,6 +744,12 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziRella v11' seçildi."
   },
   {
+    "name": "DiziWatch",
+    "internalName": "DiziWatch",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziWatch v12' seçildi."
+  },
+  {
     "name": "DiziYou",
     "internalName": "DiziYou",
     "source": "Feroxx Kekik",
@@ -784,6 +778,12 @@
     "internalName": "Dmax",
     "source": "TurkSinema",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'DMax v2' seçildi."
+  },
+  {
+    "name": "DramaVakti",
+    "internalName": "DramaVakti",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DramaVakti v1' seçildi."
   },
   {
     "name": "FilmMakinesi",
@@ -969,25 +969,31 @@
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v48' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v49' seçildi."
   },
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "Ripplay",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v48' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v49' seçildi."
   },
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "BTVault",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v48' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v49' seçildi."
   },
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v48' seçildi."
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'JetFilmizle v49' seçildi."
+  },
+  {
+    "name": "Konflix",
+    "internalName": "Konflix",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Konflix v1' seçildi."
   },
   {
     "name": "KultFilmler",
@@ -1030,6 +1036,12 @@
     "internalName": "NewTVLive",
     "source": "TurkSinema",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'NewTVLive v4' seçildi."
+  },
+  {
+    "name": "OnePaceTR",
+    "internalName": "OnePaceTR",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'OnePaceTR v1' seçildi."
   },
   {
     "name": "RareFilmm",
@@ -1152,6 +1164,18 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'TrAnimeIzle v4' seçildi."
   },
   {
+    "name": "TRSesliKitap",
+    "internalName": "TRSesliKitap",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TRSesliKitap v1' seçildi."
+  },
+  {
+    "name": "TurkceCizgiFilmArsivi",
+    "internalName": "TurkceCizgiFilmArsivi",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TurkceCizgiFilmArsivi v1' seçildi."
+  },
+  {
     "name": "WebteIzle",
     "internalName": "WebteIzle",
     "source": "Feroxx Kekik",
@@ -1168,6 +1192,12 @@
     "internalName": "WebteIzle",
     "source": "TurkSinema",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebteIzle v21' seçildi."
+  },
+  {
+    "name": "Wfilmizle",
+    "internalName": "Wfilmizle",
+    "source": "TurkSinema",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Wfilmizle v1' seçildi."
   },
   {
     "name": "WioSpor",
@@ -1206,102 +1236,6 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'YabanciDizi v9' seçildi."
   },
   {
-    "name": "TRanimaci",
-    "internalName": "TRanimaci",
-    "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TRanimaci v19' seçildi."
-  },
-  {
-    "name": "TRanimaci",
-    "internalName": "TRanimaci",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TRanimaci v19' seçildi."
-  },
-  {
-    "name": "WebDramaTurkey",
-    "internalName": "WebDramaTurkey",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v11' seçildi."
-  },
-  {
-    "name": "WebdramaTurkey2",
-    "internalName": "WebdramaTurkey2",
-    "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebDramaTurkey v11' seçildi."
-  },
-  {
-    "name": "AsyaWatch",
-    "internalName": "AsyaWatch",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'AsyaWatch v3' seçildi."
-  },
-  {
-    "name": "AsyaWatch",
-    "internalName": "AsyaWatch",
-    "source": "BTVault",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'AsyaWatch v3' seçildi."
-  },
-  {
-    "name": "DiziWatch",
-    "internalName": "DiziWatch",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziWatch v12' seçildi."
-  },
-  {
-    "name": "Konflix",
-    "internalName": "Konflix",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Konflix v1' seçildi."
-  },
-  {
-    "name": "SeyirTURK",
-    "internalName": "SeyirTURK",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'SeyirTURK v13' seçildi."
-  },
-  {
-    "name": "SeyirTURK",
-    "internalName": "SeyirTURK",
-    "source": "TurkSpor",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'SeyirTURK v13' seçildi."
-  },
-  {
-    "name": "One Pace TR",
-    "internalName": "OnePaceTR",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'One Pace TR v1' seçildi."
-  },
-  {
-    "name": "TurkceCizgiFilmArsivi",
-    "internalName": "TurkceCizgiFilmArsivi",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TurkceCizgiFilmArsivi v1' seçildi."
-  },
-  {
-    "name": "Wfilmizle",
-    "internalName": "Wfilmizle",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Wfilmizle v1' seçildi."
-  },
-  {
-    "name": "DiziKorea",
-    "internalName": "DiziKorea",
-    "source": "Feroxx Kekik",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
-  },
-  {
-    "name": "DiziKorea",
-    "internalName": "DiziKorea",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
-  },
-  {
-    "name": "Anizium",
-    "internalName": "Anizium",
-    "source": "TurkSinema",
-    "reason": "Tekilleştirme yapıldı; daha güncel olan 'Anizium v2' seçildi."
-  },
-  {
     "name": "AnimeciX",
     "internalName": "AnimeciX",
     "source": "Feroxx Kekik",
@@ -1312,6 +1246,12 @@
     "internalName": "AnimeciX",
     "source": "BTVault",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'AnimeciX v21' seçildi."
+  },
+  {
+    "name": "AsyaWatch",
+    "internalName": "AsyaWatch",
+    "source": "BTVault",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'AsyaWatch v3' seçildi."
   },
   {
     "name": "CanliTV",
@@ -1416,6 +1356,12 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'SelcukSports v12' seçildi."
   },
   {
+    "name": "SeyirTURK",
+    "internalName": "SeyirTURK",
+    "source": "TurkSpor",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'SeyirTURK v13' seçildi."
+  },
+  {
     "name": "Taraftarium24",
     "internalName": "Taraftarium24",
     "source": "TurkSpor",
@@ -1458,10 +1404,22 @@
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'AsyaAnimeleri v1' seçildi."
   },
   {
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "source": "Feroxx Kekik",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'DiziKorea v41' seçildi."
+  },
+  {
     "name": "Sinewix",
     "internalName": "Sinewix",
     "source": "Feroxx Kekik",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'Sinewix v5' seçildi."
+  },
+  {
+    "name": "TRanimaci",
+    "internalName": "TRanimaci",
+    "source": "Feroxx Kekik",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'TRanimaci v19' seçildi."
   },
   {
     "name": "TRasyalog",
@@ -1474,5 +1432,11 @@
     "internalName": "TurkAnime",
     "source": "Feroxx Kekik",
     "reason": "Tekilleştirme yapıldı; daha güncel olan 'TurkAnime v14' seçildi."
+  },
+  {
+    "name": "WebdramaTurkey2",
+    "internalName": "WebdramaTurkey2",
+    "source": "Feroxx Kekik",
+    "reason": "Tekilleştirme yapıldı; daha güncel olan 'WebdramaTurkey2 v1' seçildi."
   }
 ]
