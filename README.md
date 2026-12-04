@@ -1,6 +1,6 @@
 # ⚡ CloudStream Süper Repo (Otonom & DiziPal VIP Korumalı)
 
-> ### 🔥 Güncel Aktif DiziPal Adresi: **https://dizipal2163.com** *(Otonom Doğrulandı)*
+> ### 🔥 Güncel Aktif DiziPal Adresi: **https://dizipal2164.com** *(Otonom Doğrulandı)*
 
 > **En kaliteli Türkçe CloudStream eklentilerini (.cs3) sıfır önbellek gecikmesiyle sunan,**
 > **DiziPal VIP korumalı, tam tekilleştirilmiş ve SHA256 hatasız süper repo.**
@@ -19,8 +19,8 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Genel Durum & İstatistikler
 
-- 🕒 **Son Güncelleme:** `04.12.2026 - 12:26:33 (TSİ / GMT+3)`
-- 🌟 **Aktif DiziPal Adresi:** `https://dizipal2163.com`
+- 🕒 **Son Güncelleme:** `04.12.2026 - 23:10:11 (TSİ / GMT+3)`
+- 🌟 **Aktif DiziPal Adresi:** `https://dizipal2164.com`
 - 📦 **Aktif Öz Türkçe Eklenti:** `91` adet (Tekilleştirilmiş)
 - 🗑️ **Elenen Kopya / Yabancı Eklenti:** `240` adet ([broken_plugins.json](broken_plugins.json))
 - 🛡️ **SHA256 Hatası Engeli:** `Aktif (Transfer Uyuşmazlıkları Önlenmiştir)`
@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **⭐ DiziPal [EN GÜNCEL - Aktif]** | `v29` | `tr` | TurkSinema | 237.0 KB |
 | **DiziPal (Orijinal) [TurkSinema]** | `v10` | `tr` | TurkSinema | 239.1 KB |
 | **DiziPal [Ripplay]** | `v48` | `tr` | Ripplay | 19.6 KB |
-| **DiziPal [Feroxx Kekik]** | `v128` | `tr` | Feroxx Kekik | 39.0 KB |
+| **DiziPal [Feroxx Kekik]** | `v129` | `tr` | Feroxx Kekik | 39.0 KB |
 | **DiziPal (Orijinal) [Feroxx Kekik]** | `v117` | `tr` | Feroxx Kekik | 43.4 KB |
 | **AileTV** | `v5` | `tr` | TurkSinema | 122.0 KB |
 | **AltiYuzAltmisAltiFilmIzle** | `v8` | `tr` | TurkSinema | 109.2 KB |
