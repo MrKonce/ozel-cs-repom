@@ -1,6 +1,6 @@
 {
   "name": "CloudStream Süper Repo",
-  "description": "En güncel Türkçe CloudStream eklentilerini (cs3) birleştiren, DiziPal VIP korumalı, Anti-Break ve sıfır önbellek gecikmeli otonom süper repo.",
+  "description": "En güncel Türkçe CloudStream eklentilerini (cs3) gerçek TR canlılık ve BTK Radarı ile doğrulayıp tekilleştiren otonom süper repo.",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/plugins.json"

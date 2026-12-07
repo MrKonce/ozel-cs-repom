@@ -1,124 +1,147 @@
-# ⚡ CloudStream Süper Repo (Otonom & DiziPal VIP Korumalı)
+# ⚡ CloudStream Süper Repo (TR BTK Radarı & Gerçek CS3 Doğrulamalı)
 
-> ### 🔥 Güncel Aktif DiziPal Adresi: **https://dizipal2149.com** *(Otonom Doğrulandı)*
+> ### 🔥 Doğrulanmış Aktif DiziPal Adresi: **https://dizipal1.rest** *(TR Erişim Onaylı)*
 
-> **En kaliteli Türkçe CloudStream eklentilerini (.cs3) sıfır önbellek gecikmesiyle sunan,**
-> **DiziPal VIP korumalı, tam tekilleştirilmiş ve SHA256 hatasız süper repo.**
-
-## 🚀 Hızlı Kurulum (CloudStream Uygulamasına Ekleme)
-
-CloudStream uygulamasında aşağıdaki bağlantıyı depo olarak ekleyerek tüm eklentilere anında erişebilirsiniz:
+## 🚀 Hızlı Kurulum (CloudStream)
 
 ```text
 https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 ```
 
-*(Bu bağlantı doğrudan `raw.githubusercontent.com` üzerinden sıfır gecikmeyle güncellenir ve eklenti çakışması yapmaz.)*
+> **İpucu (Türk Telekom / BTK DNS Koruması):** CloudStream içinde `Ayarlar > Genel > HTTPS üzerinden DNS (DoH)` ayarını **Cloudflare** veya **Google** yapmanız `🟠 DoH / VPN` etiketli pek çok siteye ek uygulama olmadan erişmenizi sağlar (SNI/DPI engelli siteler için GoodbyeDPI / ByeDPI / WARP gerekir).
 
 ---
 
-## 📊 Genel Durum & İstatistikler
+## 📊 Sağlık Raporu & İstatistikler
 
-- 🕒 **Son Güncelleme:** `15.11.2026 - 23:53:50 (TSİ / GMT+3)`
-- 🌟 **Aktif DiziPal Adresi:** `https://dizipal2149.com`
-- 📦 **Aktif Öz Türkçe Eklenti:** `86` adet (Tekilleştirilmiş)
-- 🗑️ **Elenen Kopya / Yabancı Eklenti:** `241` adet ([broken_plugins.json](broken_plugins.json))
-- 🛡️ **SHA256 Hatası Engeli:** `Aktif (Transfer Uyuşmazlıkları Önlenmiştir)`
+- 🕒 **Son Güncelleme:** `07.12.2026 - 20:48:14 (TSİ / GMT+3)`
+- 🛰️ **TR Radar Modu:** `local_tr_isp`
+- 📦 **Toplam Seçkin Eklenti:** `114` adet
+- 🟢 **TR Doğrudan Açık:** `104` | 🟡 **Cloudflare:** `3` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `7`
+- 🗑️ **Elenen Ölü / Mükerrer Kayıt:** `252` adet ([broken_plugins.json](broken_plugins.json))
 
 ---
 
 ## 📦 Aktif Eklentiler Listesi
 
-<details open><summary><b>Toplam 86 Çalışan Eklentiyi Göster</b></summary>
+<details open><summary><b>Toplam 114 Eklentiyi Göster</b></summary>
 
-| Eklenti Adı | Sürüm | Dil | Kaynak | Dosya Boyutu |
-|:---|:---:|:---:|:---|:---:|
-| **⭐ DiziPal [EN GÜNCEL - Aktif]** | `v27` | `tr` | TurkSinema | 229.0 KB |
-| **DiziPal (Orijinal) [TurkSinema]** | `v10` | `tr` | TurkSinema | 231.2 KB |
-| **DiziPal [Ripplay]** | `v48` | `tr` | Ripplay | 19.6 KB |
-| **DiziPal (Orijinal) [Feroxx Kekik]** | `v115` | `tr` | Feroxx Kekik | 31.5 KB |
-| **DiziPal [Feroxx Kekik]** | `v122` | `tr` | Feroxx Kekik | 37.4 KB |
-| **AileTV** | `v5` | `tr` | TurkSinema | 116.8 KB |
-| **AltiYuzAltmisAltiFilmIzle** | `v8` | `tr` | TurkSinema | 103.8 KB |
-| **AniArsiv** | `v1` | `tr` | TurkSinema | 107.9 KB |
-| **AnizmProvider** | `v24` | `tr` | TurkSinema | 111.2 KB |
-| **BelgeselX** | `v17` | `tr` | Feroxx Kekik | 30.4 KB |
-| **BingeBang** | `v2` | `all` | TurkSinema | 122.6 KB |
-| **CizgiMax** | `v17` | `tr` | Feroxx Kekik | 54.4 KB |
-| **CNCVerseDisneyPlus** | `v8` | `tr` | TurkSinema | 146.1 KB |
-| **CNCVerseNetflix** | `v8` | `tr` | TurkSinema | 146.2 KB |
-| **CNCVersePrimeVideo** | `v8` | `tr` | TurkSinema | 146.2 KB |
-| **Ddizi** | `v24` | `tr` | Feroxx Kekik | 19.6 KB |
-| **DDiziAlternatif** | `v8` | `tr` | TurkSinema | 116.4 KB |
-| **DiziBal** | `v8` | `tr` | TurkSinema | 135.9 KB |
-| **DiziBol** | `v8` | `tr` | TurkSinema | 135.9 KB |
-| **DiziBox** | `v26` | `tr` | Feroxx Kekik | 30.7 KB |
-| **DiziFilmIzle** | `v8` | `tr` | TurkSinema | 136.0 KB |
-| **Dizilla** | `v95` | `tr` | Feroxx Kekik | 27.5 KB |
-| **DiziMom** | `v64` | `tr` | Feroxx Kekik | 34.0 KB |
-| **DiziRella** | `v11` | `tr` | TurkSinema | 135.9 KB |
-| **DiziYou** | `v26` | `tr` | Feroxx Kekik | 15.6 KB |
-| **Dmax** | `v1` | `tr` | TurkSinema | 110.9 KB |
-| **FilmMakinesi** | `v59` | `tr` | Feroxx Kekik | 33.8 KB |
-| **FilmModu** | `v19` | `tr` | Feroxx Kekik | 16.1 KB |
-| **FlixNetwork** | `v7` | `tr` | TurkSinema | 110.4 KB |
-| **HDFilmCehennemi** | `v58` | `tr` | Feroxx Kekik | 47.4 KB |
-| **HintFilmIzle** | `v2` | `tr` | TurkSinema | 162.2 KB |
-| **InatBox** | `v30` | `tr` | Feroxx Kekik | 36.0 KB |
-| **IzleOyna** | `v3` | `tr` | TurkSinema | 101.4 KB |
-| **JetFilmizle** | `v48` | `tr` | Feroxx Kekik | 18.3 KB |
-| **KultFilmler** | `v16` | `tr` | Feroxx Kekik | 26.6 KB |
-| **MinikaCocuk** | `v3` | `tr` | TurkSinema | 110.9 KB |
-| **MinikaGO** | `v3` | `tr` | TurkSinema | 110.9 KB |
-| **NewTVLive** | `v4` | `tr` | TurkSpor | 176.4 KB |
-| **RareFilmm** | `v7` | `tr` | TurkSinema | 111.2 KB |
-| **RecTV** | `v118` | `tr` | Feroxx Kekik | 30.4 KB |
-| **SelcukFlix** | `v9` | `tr` | TurkSinema | 287.6 KB |
-| **SetFilmIzle** | `v32` | `tr` | Feroxx Kekik | 24.5 KB |
-| **SezonlukDizi** | `v10` | `tr` | TurkSinema | 121.6 KB |
-| **SinemaCX** | `v26` | `tr` | Feroxx Kekik | 16.3 KB |
-| **SinemaGG** | `v2` | `tr` | TurkSinema | 108.7 KB |
-| **Sinemakolik** | `v1` | `tr` | TurkSinema | 119.3 KB |
-| **SinemaTV** | `v9` | `az` | TurkSinema | 132.0 KB |
-| **TLCtr** | `v19` | `tr` | Feroxx Kekik | 13.9 KB |
-| **TrAnimeIzle** | `v3` | `tr` | TurkSinema | 116.6 KB |
-| **WebteIzle** | `v21` | `tr` | Feroxx Kekik | 23.6 KB |
-| **WioSpor** | `v56` | `tr` | TurkSpor | 816.1 KB |
-| **YabanciDizi** | `v9` | `tr` | Ripplay | 46.5 KB |
-| **TRanimaci** | `v19` | `tr` | Feroxx Kekik | 16.5 KB |
-| **WebDramaTurkey** | `v10` | `tr` | TurkSinema | 137.2 KB |
-| **AsyaWatch** | `v3` | `tr` | TurkSinema | 118.8 KB |
-| **DiziWatch** | `v12` | `tr` | TurkSinema | 108.2 KB |
-| **Konflix** | `v1` | `tr` | TurkSinema | 110.9 KB |
-| **SeyirTURK** | `v13` | `tr` | TurkSinema | 214.5 KB |
-| **One Pace TR** | `v1` | `tr` | TurkSinema | 110.3 KB |
-| **AnimeciX** | `v21` | `tr` | Feroxx Kekik | 25.9 KB |
-| **CanliTV** | `v10` | `tr` | Feroxx Kekik | 20.0 KB |
-| **DiziGom** | `v1` | `tr` | BTVault | 19.7 KB |
-| **DiziMag** | `v2` | `tr` | BTVault | 29.7 KB |
-| **DiziPod** | `v3` | `tr` | Feroxx Kekik | 23.0 KB |
-| **IzleAI** | `v6` | `tr` | BTVault | 28.8 KB |
-| **powerDizi** | `v1` | `tr` | BTVault | 20.0 KB |
-| **SporTV** | `v1` | `tr` | BTVault | 13.4 KB |
-| **vavooSpor** | `v2` | `tr` | BTVault | 21.3 KB |
-| **XPrime** | `v1` | `tr` | BTVault | 31.3 KB |
-| **YouTube** | `v5` | `tr` | BTVault | 16.7 KB |
-| **ArdaSpor** | `v12` | `tr` | TurkSpor | 178.5 KB |
-| **AslanTV** | `v13` | `tr` | TurkSpor | 260.6 KB |
-| **BirdirbirIPTV** | `v28` | `tr` | TurkSpor | 232.8 KB |
-| **Dexter** | `v1` | `tr` | TurkSpor | 165.0 KB |
-| **SelcukSports** | `v12` | `tr` | TurkSpor | 170.3 KB |
-| **Taraftarium24** | `v14` | `tr` | TurkSpor | 171.5 KB |
-| **TRGoals** | `v3` | `tr` | TurkSpor | 227.3 KB |
-| **TurkSpor** | `v6` | `tr` | TurkSpor | 441.3 KB |
-| **WioSync** | `v2` | `tr` | TurkSpor | 163.3 KB |
-| **TRLive** | `v1` | `tr` | TurkSpor | 12.0 KB |
-| **OwnedSites** | `v2` | `tr` | Ripplay | 44.1 KB |
-| **AsyaAnimeleri** | `v1` | `tr` | Feroxx Kekik | 13.4 KB |
-| **DiziKorea** | `v41` | `tr` | Feroxx Kekik | 23.0 KB |
-| **Sinewix** | `v4` | `tr` | Feroxx Kekik | 26.1 KB |
-| **TRasyalog** | `v66` | `tr` | Feroxx Kekik | 22.6 KB |
-| **TurkAnime** | `v14` | `tr` | Feroxx Kekik | 18.6 KB |
+| Eklenti Adı | TR Erişim Durumu | Tespit Edilen Domain | Kaynak | Sürüm |
+|:---|:---|:---|:---|:---:|
+| **⭐ DiziPal [Aktif - TR Engelsiz]** | 🟢 Doğrudan Açık | `https://dizipal1.rest` | Feroxx Kekik | `v117` |
+| **DiziPal [Yedek - TR_OPEN_200]** | 🟢 Doğrudan Açık | `https://ddizipal.com` | TurkSinema | `v29` |
+| **DiziPal [Yedek - CF]** | 🟡 Cloudflare | `https://dizipal1601.com` | BigBullApp | `v28` |
+| **AniArsiv** | 🟢 Doğrudan Açık | `https://aniarsiv.com` | BigBullApp | `v11` |
+| **AnimeciX** | 🟢 Doğrudan Açık | `https://animecix.tv` | BigBullApp | `v10` |
+| **Animeler** | 🟢 Doğrudan Açık | `https://animeler.live` | BigBullApp | `v17` |
+| **AnimeTR** | 🟢 Doğrudan Açık | `https://animetr.co` | BigBullApp | `v9` |
+| **Animexe** | 🟢 Doğrudan Açık | `https://animexe.com` | BigBullApp | `v1` |
+| **Anizium** | 🟢 Doğrudan Açık | `https://anizium.co` | TurkSinema | `v3` |
+| **Anizm** | 🟢 Doğrudan Açık | `https://turkanime.info` | BigBullApp | `v15` |
+| **AsyaAnimeleri** | 🟢 Doğrudan Açık | `https://asyaanimeleri.top` | BigBullApp | `v21` |
+| **AsyaDizi** | 🟠 DoH / VPN | `https://asyadizi.com` | BigBullApp | `v14` |
+| **Asyadizileriizle** | 🟢 Doğrudan Açık | `https://asyadizileriizle.com` | BigBullApp | `v17` |
+| **AsyaFanatikleri** | 🟢 Doğrudan Açık | `https://asyafanatikleri.vip` | BigBullApp | `v13` |
+| **AsyaFilmIzle** | 🟢 Doğrudan Açık | `https://asyafilmizle.com` | BigBullApp | `v6` |
+| **AsyaMax** | 🟢 Doğrudan Açık | `https://asyamax.com` | BigBullApp | `v7` |
+| **AsyaWatch** | 🟢 Doğrudan Açık | `https://asyawatch.com` | BigBullApp | `v19` |
+| **ATV** | 🟢 Doğrudan Açık | `https://www.atv.com.tr` | BigBullApp | `v8` |
+| **BelgeselX** | 🟢 Doğrudan Açık | `https://belgeselx.com` | BigBullApp | `v15` |
+| **BirAsyaDizi** | 🟢 Doğrudan Açık | `https://www.birasyadizi.cx` | BigBullApp | `v16` |
+| **CanliDizi** | 🟢 Doğrudan Açık | `https://canlidizi.sbs` | BigBullApp | `v12` |
+| **CanliTV** | 🟢 Doğrudan Açık | `https://canli.edessatv.com` | BigBullApp | `v24` |
+| **CizgiMax** | 🟢 Doğrudan Açık | `https://cizgimax.online` | TurkSinema | `v11` |
+| **CizgiSite** | 🟢 Doğrudan Açık | `https://www.cizgi.site` | BigBullApp | `v15` |
+| **CizgiVeDizi** | 🟢 Doğrudan Açık | `https://cizgivedizi.net` | BigBullApp | `v11` |
+| **Ddizi** | 🟢 Doğrudan Açık | `https://www.ddizi.tel` | BigBullApp | `v14` |
+| **DDizimag** | 🟢 Doğrudan Açık | `https://ddizimag2.icu` | BigBullApp | `v11` |
+| **Diziasia** | 🟢 Doğrudan Açık | `https://diziasia.com` | BigBullApp | `v16` |
+| **DiziBal** | 🟢 Doğrudan Açık | `https://dizibal.org` | BigBullApp | `v12` |
+| **Dizibox** | 🟢 Doğrudan Açık | `https://www.dizibox.live` | BigBullApp | `v20` |
+| **DiziCaN** | 🟢 Doğrudan Açık | `https://dizican.cc` | BigBullApp | `v20` |
+| **DiziCehennemi** | 🟢 Doğrudan Açık | `https://dizicehennemi.live` | BigBullApp | `v8` |
+| **Dizigecesi** | 🟢 Doğrudan Açık | `https://dizigecesi.com` | BigBullApp | `v21` |
+| **Diziizle** | 🟢 Doğrudan Açık | `https://diziizle3.biz` | BigBullApp | `v12` |
+| **Dizikorea3** | 🟢 Doğrudan Açık | `https://dizikorea3.com` | BigBullApp | `v18` |
+| **Dizilab** | 🟢 Doğrudan Açık | `https://dizilab.cc` | BigBullApp | `v12` |
+| **DiziLife** | 🟢 Doğrudan Açık | `https://dizi89.life` | BigBullApp | `v24` |
+| **Dizilla** | 🟢 Doğrudan Açık | `https://dizilla.la` | BigBullApp | `v21` |
+| **DiziMom** | 🟢 Doğrudan Açık | `https://www.dizidad.com` | Feroxx Kekik | `v64` |
+| **DiziPod** | 🟢 Doğrudan Açık | `https://dizipod.com` | BigBullApp | `v16` |
+| **Dizirella** | 🟢 Doğrudan Açık | `https://dizirella.one` | BigBullApp | `v12` |
+| **DiziWatch** | 🟢 Doğrudan Açık | `https://diziwatch.org` | BigBullApp | `v5` |
+| **DiziYou** | 🟢 Doğrudan Açık | `https://www.diziyou.love` | BigBullApp | `v17` |
+| **DMAX** | 🟢 Doğrudan Açık | `https://www.dmax.com.tr` | BigBullApp | `v14` |
+| **DramaDizilerim** | 🟢 Doğrudan Açık | `https://dramadizilerim1.com` | BigBullApp | `v18` |
+| **DramaVakti** | 🟢 Doğrudan Açık | `https://dramavakti.com` | TurkSinema | `v1` |
+| **FilmEkseni** | 🟢 Doğrudan Açık | `https://filmekseni.pro` | BigBullApp | `v11` |
+| **FilmiFullizle** | 🟢 Doğrudan Açık | `https://www.filmifullizle.news` | BigBullApp | `v6` |
+| **Filmizle** | 🟠 DoH / VPN | `https://hdfilmizle.biz` | BigBullApp | `v5` |
+| **Filmizyon** | 🟠 DoH / VPN | `https://www.filmizyon.net` | BigBullApp | `v11` |
+| **FilmKovasi** | 🟢 Doğrudan Açık | `https://filmkovasi.co` | BigBullApp | `v14` |
+| **FilmMakinesi2** | 🟢 Doğrudan Açık | `https://filmmakinesi.co` | BigBullApp | `v12` |
+| **FilmModu** | 🟢 Doğrudan Açık | `https://filmmodu.cafe` | BigBullApp | `v15` |
+| **FlixNetwork** | 🟢 Doğrudan Açık | `https://flixnetwork.is` | TurkSinema | `v7` |
+| **FullHDFilm** | 🟢 Doğrudan Açık | `https://fullhdfilmizlebox.vip` | BigBullApp | `v14` |
+| **FullHDFilmizlesene** | 🟠 DoH / VPN | `https://www.fullhdfilmizlesene.now` | BigBullApp | `v16` |
+| **HDFilmCehennemi** | 🟡 Cloudflare | `https://www.hdfilmcehennemi.nl` | BigBullApp | `v30` |
+| **HDFilmCehennemi2** | 🟢 Doğrudan Açık | `https://www.hdfilmcehennemi2.biz` | BigBullApp | `v10` |
+| **HDFilmDelisi** | 🟢 Doğrudan Açık | `https://hdfilmdelisi1.com` | BigBullApp | `v15` |
+| **HDFilmDiziIzle** | 🟢 Doğrudan Açık | `https://www.hdfilmdiziizle.com` | BigBullApp | `v17` |
+| **HintFilmIzle** | 🟢 Doğrudan Açık | `https://www.hintfilmizle.com` | TurkSinema | `v2` |
+| **InatBoxBC** | 🟢 Doğrudan Açık | `https://ironsdk.net` | MRC Türkçe | `v6` |
+| **Izle7** | 🟢 Doğrudan Açık | `https://www.izle7.com` | BigBullApp | `v7` |
+| **IzleFilm** | 🟠 DoH / VPN | `https://izlefilm.net` | BigBullApp | `v11` |
+| **IzleOyna** | 🟢 Doğrudan Açık | `https://www.izleoyna.com` | TurkSinema | `v3` |
+| **JetFilmizle** | 🟢 Doğrudan Açık | `https://jetfilmizle.eu` | BigBullApp | `v15` |
+| **KanalD** | 🟢 Doğrudan Açık | `https://www.kanald.com.tr` | BigBullApp | `v12` |
+| **Konflix** | 🟢 Doğrudan Açık | `https://flcxx.diz2.site` | TurkSinema | `v1` |
+| **KoreanTurk** | 🟢 Doğrudan Açık | `https://koreanturk.tv` | BigBullApp | `v14` |
+| **Kultfilmler** | 🟠 DoH / VPN | `https://kultfilmler.net` | BigBullApp | `v12` |
+| **MinikaCocuk** | 🟢 Doğrudan Açık | `https://www.minikacocuk.com.tr` | BigBullApp | `v13` |
+| **MinikaGO** | 🟢 Doğrudan Açık | `https://www.minikago.com.tr` | BigBullApp | `v14` |
+| **NetFilmizle** | 🟢 Doğrudan Açık | `https://netfilmizle.com` | BigBullApp | `v11` |
+| **NewTVLive** | 🟢 Doğrudan Açık | `https://tv.newtane.com` | TurkSinema | `v3` |
+| **NowTV** | 🟢 Doğrudan Açık | `https://www.nowtv.com.tr` | BigBullApp | `v6` |
+| **Onepacetr** | 🟢 Doğrudan Açık | `https://onepacetr.net` | BigBullApp | `v13` |
+| **OnlineDizi** | 🟢 Doğrudan Açık | `https://onlinedizi.eu` | BigBullApp | `v12` |
+| **OnlineFilmizle** | 🟢 Doğrudan Açık | `https://onlinefilmizle.net` | BigBullApp | `v5` |
+| **OpenAnime** | 🟢 Doğrudan Açık | `https://openani.me` | MRC Türkçe | `v15` |
+| **PuhuTV** | 🟢 Doğrudan Açık | `https://puhutv.com` | BigBullApp | `v9` |
+| **RareFilmm** | 🟢 Doğrudan Açık | `https://rarefilmm.com` | MRC Türkçe | `v6` |
+| **Rectv** | 🟢 Doğrudan Açık | `https://a.psrectv80.xyz` | BigBullApp | `v11` |
+| **RoketDizi** | 🟢 Doğrudan Açık | `https://roketdizi.life` | BigBullApp | `v9` |
+| **SeiCode** | 🟢 Doğrudan Açık | `https://seicode.net` | BigBullApp | `v6` |
+| **SelcukFlix** | 🟢 Doğrudan Açık | `https://selcukflix.app` | BigBullApp | `v17` |
+| **SetFilmIzle** | 🟢 Doğrudan Açık | `https://www.setfilmizle.ltd` | BigBullApp | `v15` |
+| **Sezonlukdizi** | 🟢 Doğrudan Açık | `https://sezonlukdizi.cc` | BigBullApp | `v17` |
+| **ShowTV** | 🟢 Doğrudan Açık | `https://www.showtv.com.tr` | BigBullApp | `v10` |
+| **SinemaCX** | 🟢 Doğrudan Açık | `https://sinemacc.com` | BigBullApp | `v9` |
+| **SinemaIzle** | 🟢 Doğrudan Açık | `https://sinemaizle.org` | BigBullApp | `v5` |
+| **Sinemakolik** | 🟢 Doğrudan Açık | `https://sinemakolik.com` | BigBullApp | `v10` |
+| **Sinemetrik** | 🟢 Doğrudan Açık | `https://www.sinemetrik.com` | BigBullApp | `v11` |
+| **Sinewix** | 🟢 Doğrudan Açık | `https://ydfvfdizipanel.ru` | Feroxx Kekik | `v5` |
+| **Sinezy** | 🟢 Doğrudan Açık | `https://sinezy.si` | BigBullApp | `v12` |
+| **SonAnime** | 🟢 Doğrudan Açık | `https://sonanime.com` | BigBullApp | `v12` |
+| **StarTV** | 🟢 Doğrudan Açık | `https://www.startv.com.tr` | BigBullApp | `v13` |
+| **TLCtr** | 🟢 Doğrudan Açık | `https://www.tlctv.com.tr` | BigBullApp | `v16` |
+| **TRanimaci** | 🟢 Doğrudan Açık | `https://tranimaci.com` | Feroxx Kekik | `v19` |
+| **TrAnimeIzle** | 🟢 Doğrudan Açık | `https://www.tranimeizle.live` | TurkSinema | `v4` |
+| **TrDiziIzle** | 🟢 Doğrudan Açık | `https://www.trdiziizle.tv` | BigBullApp | `v10` |
+| **TRT1** | 🟢 Doğrudan Açık | `https://www.trt1.com.tr` | BigBullApp | `v7` |
+| **TurkAnimeTV** | 🟢 Doğrudan Açık | `https://turkanime.live` | BigBullApp | `v6` |
+| **TurkceCizgiFilmArsivi** | 🟢 Doğrudan Açık | `https://turkcecizgifilmarsivi.online` | BigBullApp | `v6` |
+| **TurkceDizi** | 🟢 Doğrudan Açık | `https://turkcedizi.com` | BigBullApp | `v19` |
+| **TV2** | 🟢 Doğrudan Açık | `https://www.tv2.com.tr` | BigBullApp | `v8` |
+| **TV8** | 🟢 Doğrudan Açık | `https://www.tv8.com.tr` | BigBullApp | `v16` |
+| **TvDiziler** | 🟢 Doğrudan Açık | `https://tvdiziler.tv` | BigBullApp | `v6` |
+| **UltraFilmizle** | 🟢 Doğrudan Açık | `https://hdultraizle.com` | BigBullApp | `v16` |
+| **WebdramaTurkey2** | 🟢 Doğrudan Açık | `https://webdramaturkey2.com` | BigBullApp | `v16` |
+| **WebFilmizle** | 🟢 Doğrudan Açık | `https://webfilmizle.com` | BigBullApp | `v6` |
+| **WebteIzle** | 🟡 Cloudflare | `https://webteizle.info` | BigBullApp | `v13` |
+| **Wfilmizle** | 🟠 DoH / VPN | `https://wfilmizle.pro` | TurkSinema | `v2` |
+| **Yabancidizi** | 🟢 Doğrudan Açık | `https://ybncidizi.com` | BigBullApp | `v20` |
+| **YerliDiziler** | 🟢 Doğrudan Açık | `https://yerlidiziler.com.tr` | BigBullApp | `v9` |
 
 </details>
 

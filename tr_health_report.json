@@ -1,0 +1,925 @@
+{
+  "generated_at_utc": "2026-12-07T17:48:14.272481+00:00",
+  "radar_mode": "local_tr_isp",
+  "active_dizipal": "https://dizipal1.rest",
+  "summary": {
+    "TR_OPEN_200": 104,
+    "TR_OPEN_CF_403": 3,
+    "BTK_BLOCKED": 7
+  },
+  "eliminated_or_dedup_count": 252,
+  "plugins": [
+    {
+      "name": "⭐ DiziPal [Aktif - TR Engelsiz]",
+      "internalName": "DiziPalOriginal",
+      "source": "Feroxx Kekik",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizipal1.rest",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziPal [Yedek - TR_OPEN_200]",
+      "internalName": "DiziPalHub",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://ddizipal.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziPal [Yedek - CF]",
+      "internalName": "DiziPal",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_CF_403",
+      "domain": "https://dizipal1601.com",
+      "reason": "Cloudflare HTTP 403"
+    },
+    {
+      "name": "AniArsiv",
+      "internalName": "AniArsiv",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://aniarsiv.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AnimeciX",
+      "internalName": "AnimeciX",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://animecix.tv",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Animeler",
+      "internalName": "Animeler",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://animeler.live",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AnimeTR",
+      "internalName": "AnimeTR",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://animetr.co",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Animexe",
+      "internalName": "Animexe",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://animexe.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Anizium",
+      "internalName": "Anizium",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://anizium.co",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Anizm",
+      "internalName": "Anizm",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://turkanime.info",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaAnimeleri",
+      "internalName": "AsyaAnimeleri",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyaanimeleri.top",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaDizi",
+      "internalName": "AsyaDizi",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://asyadizi.com",
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
+    },
+    {
+      "name": "Asyadizileriizle",
+      "internalName": "Asyadizileriizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyadizileriizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaFanatikleri",
+      "internalName": "AsyaFanatikleri",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyafanatikleri.vip",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaFilmIzle",
+      "internalName": "AsyaFilmIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyafilmizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaMax",
+      "internalName": "AsyaMax",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyamax.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "AsyaWatch",
+      "internalName": "AsyaWatch",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://asyawatch.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "ATV",
+      "internalName": "ATV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.atv.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "BelgeselX",
+      "internalName": "BelgeselX",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://belgeselx.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "BirAsyaDizi",
+      "internalName": "BirAsyaDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.birasyadizi.cx",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "CanliDizi",
+      "internalName": "CanliDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://canlidizi.sbs",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "CanliTV",
+      "internalName": "CanliTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://canli.edessatv.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "CizgiMax",
+      "internalName": "CizgiMax",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://cizgimax.online",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "CizgiSite",
+      "internalName": "CizgiSite",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.cizgi.site",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "CizgiVeDizi",
+      "internalName": "CizgiVeDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://cizgivedizi.net",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Ddizi",
+      "internalName": "Ddizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.ddizi.tel",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DDizimag",
+      "internalName": "DDizimag",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://ddizimag2.icu",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Diziasia",
+      "internalName": "Diziasia",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://diziasia.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziBal",
+      "internalName": "DiziBal",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizibal.org",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizibox",
+      "internalName": "Dizibox",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.dizibox.live",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziCaN",
+      "internalName": "DiziCaN",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizican.cc",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziCehennemi",
+      "internalName": "DiziCehennemi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizicehennemi.live",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizigecesi",
+      "internalName": "Dizigecesi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizigecesi.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Diziizle",
+      "internalName": "Diziizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://diziizle3.biz",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizikorea3",
+      "internalName": "Dizikorea3",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizikorea3.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizilab",
+      "internalName": "Dizilab",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizilab.cc",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziLife",
+      "internalName": "DiziLife",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizi89.life",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizilla",
+      "internalName": "Dizilla",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizilla.la",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziMom",
+      "internalName": "DiziMom",
+      "source": "Feroxx Kekik",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.dizidad.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziPod",
+      "internalName": "DiziPod",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizipod.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Dizirella",
+      "internalName": "Dizirella",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizirella.one",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziWatch",
+      "internalName": "DiziWatch",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://diziwatch.org",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziYou",
+      "internalName": "DiziYou",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.diziyou.love",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DMAX",
+      "internalName": "DMAX",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.dmax.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DramaDizilerim",
+      "internalName": "DramaDizilerim",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dramadizilerim1.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DramaVakti",
+      "internalName": "DramaVakti",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://dramavakti.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FilmEkseni",
+      "internalName": "FilmEkseni",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://filmekseni.pro",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FilmiFullizle",
+      "internalName": "FilmiFullizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.filmifullizle.news",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Filmizle",
+      "internalName": "Filmizle",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://hdfilmizle.biz",
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
+    },
+    {
+      "name": "Filmizyon",
+      "internalName": "Filmizyon",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://www.filmizyon.net",
+      "reason": "BTK DPI Zaman Aşımı (>4.8s)"
+    },
+    {
+      "name": "FilmKovasi",
+      "internalName": "FilmKovasi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://filmkovasi.co",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FilmMakinesi2",
+      "internalName": "FilmMakinesi2",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://filmmakinesi.co",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FilmModu",
+      "internalName": "FilmModu",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://filmmodu.cafe",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FlixNetwork",
+      "internalName": "FlixNetwork",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://flixnetwork.is",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FullHDFilm",
+      "internalName": "FullHDFilm",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://fullhdfilmizlebox.vip",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "FullHDFilmizlesene",
+      "internalName": "FullHDFilmizlesene",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://www.fullhdfilmizlesene.now",
+      "reason": "BTK DPI Zaman Aşımı (>4.8s)"
+    },
+    {
+      "name": "HDFilmCehennemi",
+      "internalName": "HDFilmCehennemi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_CF_403",
+      "domain": "https://www.hdfilmcehennemi.nl",
+      "reason": "Cloudflare HTTP 403"
+    },
+    {
+      "name": "HDFilmCehennemi2",
+      "internalName": "HDFilmCehennemi2",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.hdfilmcehennemi2.biz",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "HDFilmDelisi",
+      "internalName": "HDFilmDelisi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://hdfilmdelisi1.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "HDFilmDiziIzle",
+      "internalName": "HDFilmDiziIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.hdfilmdiziizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "HintFilmIzle",
+      "internalName": "HintFilmIzle",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.hintfilmizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "InatBoxBC",
+      "internalName": "InatBoxBC",
+      "source": "MRC Türkçe",
+      "health": "TR_OPEN_200",
+      "domain": "https://ironsdk.net",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Izle7",
+      "internalName": "Izle7",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.izle7.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "IzleFilm",
+      "internalName": "IzleFilm",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://izlefilm.net",
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
+    },
+    {
+      "name": "IzleOyna",
+      "internalName": "IzleOyna",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.izleoyna.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "JetFilmizle",
+      "internalName": "JetFilmizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://jetfilmizle.eu",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "KanalD",
+      "internalName": "KanalD",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.kanald.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Konflix",
+      "internalName": "Konflix",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://flcxx.diz2.site",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "KoreanTurk",
+      "internalName": "KoreanTurk",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://koreanturk.tv",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Kultfilmler",
+      "internalName": "Kultfilmler",
+      "source": "BigBullApp",
+      "health": "BTK_BLOCKED",
+      "domain": "https://kultfilmler.net",
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
+    },
+    {
+      "name": "MinikaCocuk",
+      "internalName": "MinikaCocuk",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.minikacocuk.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "MinikaGO",
+      "internalName": "MinikaGO",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.minikago.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "NetFilmizle",
+      "internalName": "NetFilmizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://netfilmizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "NewTVLive",
+      "internalName": "NewTVLive",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://tv.newtane.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "NowTV",
+      "internalName": "NowTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.nowtv.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Onepacetr",
+      "internalName": "Onepacetr",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://onepacetr.net",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "OnlineDizi",
+      "internalName": "OnlineDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://onlinedizi.eu",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "OnlineFilmizle",
+      "internalName": "OnlineFilmizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://onlinefilmizle.net",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "OpenAnime",
+      "internalName": "OpenAnime",
+      "source": "MRC Türkçe",
+      "health": "TR_OPEN_200",
+      "domain": "https://openani.me",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "PuhuTV",
+      "internalName": "PuhuTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://puhutv.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "RareFilmm",
+      "internalName": "RareFilmm",
+      "source": "MRC Türkçe",
+      "health": "TR_OPEN_200",
+      "domain": "https://rarefilmm.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Rectv",
+      "internalName": "Rectv",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://a.psrectv80.xyz",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "RoketDizi",
+      "internalName": "RoketDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://roketdizi.life",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SeiCode",
+      "internalName": "SeiCode",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://seicode.net",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SelcukFlix",
+      "internalName": "SelcukFlix",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://selcukflix.app",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SetFilmIzle",
+      "internalName": "SetFilmIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.setfilmizle.ltd",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Sezonlukdizi",
+      "internalName": "Sezonlukdizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sezonlukdizi.cc",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "ShowTV",
+      "internalName": "ShowTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.showtv.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SinemaCX",
+      "internalName": "SinemaCX",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sinemacc.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SinemaIzle",
+      "internalName": "SinemaIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sinemaizle.org",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Sinemakolik",
+      "internalName": "Sinemakolik",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sinemakolik.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Sinemetrik",
+      "internalName": "Sinemetrik",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.sinemetrik.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Sinewix",
+      "internalName": "Sinewix",
+      "source": "Feroxx Kekik",
+      "health": "TR_OPEN_200",
+      "domain": "https://ydfvfdizipanel.ru",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "Sinezy",
+      "internalName": "Sinezy",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sinezy.si",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "SonAnime",
+      "internalName": "SonAnime",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://sonanime.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "StarTV",
+      "internalName": "StarTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.startv.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TLCtr",
+      "internalName": "TLCtr",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.tlctv.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TRanimaci",
+      "internalName": "TRanimaci",
+      "source": "Feroxx Kekik",
+      "health": "TR_OPEN_200",
+      "domain": "https://tranimaci.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TrAnimeIzle",
+      "internalName": "TrAnimeIzle",
+      "source": "TurkSinema",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.tranimeizle.live",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TrDiziIzle",
+      "internalName": "TrDiziIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.trdiziizle.tv",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TRT1",
+      "internalName": "TRT1",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.trt1.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TurkAnimeTV",
+      "internalName": "TurkAnimeTV",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://turkanime.live",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TurkceCizgiFilmArsivi",
+      "internalName": "TurkceCizgiFilmArsivi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://turkcecizgifilmarsivi.online",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TurkceDizi",
+      "internalName": "TurkceDizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://turkcedizi.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TV2",
+      "internalName": "TV2",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.tv2.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TV8",
+      "internalName": "TV8",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.tv8.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "TvDiziler",
+      "internalName": "TvDiziler",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://tvdiziler.tv",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "UltraFilmizle",
+      "internalName": "UltraFilmizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://hdultraizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "WebdramaTurkey2",
+      "internalName": "WebdramaTurkey2",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://webdramaturkey2.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "WebFilmizle",
+      "internalName": "WebFilmizle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://webfilmizle.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "WebteIzle",
+      "internalName": "WebteIzle",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_CF_403",
+      "domain": "https://webteizle.info",
+      "reason": "Cloudflare HTTP 403"
+    },
+    {
+      "name": "Wfilmizle",
+      "internalName": "Wfilmizle",
+      "source": "TurkSinema",
+      "health": "BTK_BLOCKED",
+      "domain": "https://wfilmizle.pro",
+      "reason": "BTK DPI/Bağlantı Engeli (SSLError)"
+    },
+    {
+      "name": "Yabancidizi",
+      "internalName": "Yabancidizi",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://ybncidizi.com",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "YerliDiziler",
+      "internalName": "YerliDiziler",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://yerlidiziler.com.tr",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    }
+  ]
+}
