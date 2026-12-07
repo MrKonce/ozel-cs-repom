@@ -56,6 +56,7 @@ DOMAINS_FILE = BASE_DIR / "domains.json"
 BROKEN_PLUGINS_FILE = BASE_DIR / "broken_plugins.json"
 TR_HEALTH_FILE = BASE_DIR / "tr_health_report.json"
 README_FILE = BASE_DIR / "README.md"
+CUSTOM_DIZIPAL_CS3 = BASE_DIR / "custom_builds" / "DiziPalOriginal.cs3"
 
 MOBILE_UA = (
     "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
@@ -468,17 +469,18 @@ class TurkeyAccessRadar:
 
     @staticmethod
     def _doh_resolve(host: str) -> Tuple[int, List[str]]:
-        try:
-            r = requests.get(
-                "https://dns.google/resolve",
-                params={"name": host, "type": "A"},
-                timeout=2.5,
-            )
-            data = r.json()
-            ips = [a["data"] for a in data.get("Answer", []) if a.get("type") in (1, 5)]
-            return int(data.get("Status", -1)), ips
-        except Exception:
-            return -1, []
+        for url, hdrs in (
+            ("https://cloudflare-dns.com/dns-query", {"Accept": "application/dns-json"}),
+            ("https://dns.google/resolve", {}),
+        ):
+            try:
+                r = requests.get(url, params={"name": host, "type": "A"}, headers=hdrs, timeout=2.5)
+                data = r.json()
+                ips = [a["data"] for a in data.get("Answer", []) if a.get("type") in (1, 5)]
+                return int(data.get("Status", -1)), ips
+            except Exception:
+                continue
+        return -1, []
 
     def _probe_local_tr(self, root: str) -> Dict[str, Any]:
         host = (urlparse(root).hostname or "").lower()
@@ -486,80 +488,96 @@ class TurkeyAccessRadar:
         try:
             sys_ip = socket.gethostbyname(host)
             if "195.175.254." in sys_ip or sys_ip in ("192.168.1.1", "0.0.0.0", "127.0.0.1"):
-                btk_dns_poisoned = True
+                return {
+                    "root": root,
+                    "health": HEALTH_BTK_BLOCKED,
+                    "code": 0,
+                    "reason": f"BTK DNS Zehirlemesi ({sys_ip})",
+                    "mode": self.mode,
+                }
         except Exception:
             pass
 
+        last_exc: Optional[Exception] = None
+        for attempt in range(2):
+            try:
+                r = requests.get(
+                    root,
+                    headers={"User-Agent": MOBILE_UA, "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8"},
+                    timeout=(3.0, 3.8),
+                    verify=True,
+                    allow_redirects=True,
+                )
+                code = r.status_code
+                body = r.text
+                low = body[:6000].lower()
+
+                if any(k in low for k in ("btk.gov.tr", "5651 sayılı")):
+                    return {"root": root, "health": HEALTH_BTK_BLOCKED, "code": code, "reason": "BTK bilgilendirme sayfası", "mode": self.mode}
+
+                if any(k in low for k in ("sedoparking", "hugedomains", "domain is for sale", "buy this domain", "parked-content")):
+                    return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": "Park edilmiş domain", "mode": self.mode}
+
+                if code == 404 or code >= 500:
+                    return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": self.mode}
+
+                if code in (403, 503):
+                    hdr_low = " ".join(f"{k}:{v}".lower() for k, v in r.headers.items())
+                    if any(cf in low or cf in hdr_low for cf in ("cloudflare", "just a moment", "cf-ray", "cf-mitigated", "attention required")):
+                        return {"root": root, "health": HEALTH_TR_CF_403, "code": code, "reason": f"Cloudflare HTTP {code}", "mode": self.mode}
+                    return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": self.mode}
+
+                if code == 200 and len(body) >= 800:
+                    return {
+                        "root": root,
+                        "health": HEALTH_TR_OPEN_200,
+                        "code": 200,
+                        "final_url": r.url,
+                        "reason": "TR Doğrudan Açık (HTTP 200)",
+                        "mode": self.mode,
+                    }
+
+                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"Boş/yetersiz yanıt ({len(body)}B)", "mode": self.mode}
+
+            except requests.exceptions.SSLError as e:
+                last_exc = e
+                if attempt == 0:
+                    time.sleep(0.35)
+                    continue
+            except Exception as e:
+                last_exc = e
+                break
+
         doh_status, doh_ips = self._doh_resolve(host)
-        if doh_status == 3 or (doh_status == 0 and not doh_ips):
-            return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": "NXDOMAIN", "mode": self.mode}
-
-        try:
-            r = requests.get(
-                root,
-                headers={"User-Agent": MOBILE_UA, "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8"},
-                timeout=(2.8, 3.2),
-                verify=True,
-                allow_redirects=True,
-            )
-            code = r.status_code
-            body = r.text
-            low = body[:6000].lower()
-
-            if any(k in low for k in ("btk.gov.tr", "5651 sayılı")):
-                return {"root": root, "health": HEALTH_BTK_BLOCKED, "code": code, "reason": "BTK bilgilendirme sayfası", "mode": self.mode}
-
-            if any(k in low for k in ("sedoparking", "hugedomains", "domain is for sale", "buy this domain", "parked-content")):
-                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": "Park edilmiş domain", "mode": self.mode}
-
-            if code == 404 or code >= 500:
-                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": self.mode}
-
-            if code in (403, 503):
-                hdr_low = " ".join(f"{k}:{v}".lower() for k, v in r.headers.items())
-                if any(cf in low or cf in hdr_low for cf in ("cloudflare", "just a moment", "cf-ray", "cf-mitigated", "attention required")):
-                    return {"root": root, "health": HEALTH_TR_CF_403, "code": code, "reason": f"Cloudflare HTTP {code}", "mode": self.mode}
-                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": self.mode}
-
-            if code == 200 and len(body) >= 800:
-                return {
-                    "root": root,
-                    "health": HEALTH_TR_OPEN_200,
-                    "code": 200,
-                    "final_url": r.url,
-                    "reason": "TR Doğrudan Açık (HTTP 200)",
-                    "mode": self.mode,
-                }
-
-            return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"Boş/yetersiz yanıt ({len(body)}B)", "mode": self.mode}
-
-        except Exception as e:
-            if doh_status == 0 and len(doh_ips) > 0:
-                reason = "BTK DNS Zehirlemesi (195.175.254.2)" if btk_dns_poisoned else f"BTK DPI/Bağlantı Engeli ({type(e).__name__})"
-                return {"root": root, "health": HEALTH_BTK_BLOCKED, "code": 0, "reason": reason, "mode": self.mode}
-            return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": type(e).__name__, "mode": self.mode}
+        if doh_status == 0 and len(doh_ips) > 0:
+            return {"root": root, "health": HEALTH_BTK_BLOCKED, "code": 0, "reason": f"BTK DPI/Bağlantı Engeli ({type(last_exc).__name__})", "mode": self.mode}
+        return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": type(last_exc).__name__ if last_exc else "DEAD", "mode": self.mode}
 
     def _probe_runner_global(self, root: str) -> Dict[str, Any]:
-        host = (urlparse(root).hostname or "").lower()
-        doh_status, doh_ips = self._doh_resolve(host)
-        if doh_status == 3 or (doh_status == 0 and not doh_ips):
-            return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": "NXDOMAIN", "mode": "global_runner"}
-
-        try:
-            r = requests.get(root, headers={"User-Agent": MOBILE_UA}, timeout=(3.5, 4.5), verify=True, allow_redirects=True)
-            code = r.status_code
-            low = r.text[:6000].lower()
-            if any(k in low for k in PARKED_BTK_KEYWORDS):
-                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": "Park/BTK sayfası", "mode": "global_runner"}
-            if code == 404 or code >= 500:
-                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": "global_runner"}
-            if code in (403, 503):
-                return {"root": root, "health": HEALTH_TR_CF_403, "code": code, "reason": f"Cloudflare HTTP {code}", "mode": "global_runner"}
-            if code == 200 and len(r.text) >= 800:
-                return {"root": root, "health": HEALTH_TR_OPEN_200, "code": 200, "final_url": r.url, "reason": "Global HTTP 200", "mode": "global_runner"}
-            return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"Boş yanıt ({len(r.text)}B)", "mode": "global_runner"}
-        except Exception as e:
-            return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": type(e).__name__, "mode": "global_runner"}
+        last_exc: Optional[Exception] = None
+        for attempt in range(2):
+            try:
+                r = requests.get(root, headers={"User-Agent": MOBILE_UA}, timeout=(3.5, 4.5), verify=True, allow_redirects=True)
+                code = r.status_code
+                low = r.text[:6000].lower()
+                if any(k in low for k in PARKED_BTK_KEYWORDS):
+                    return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": "Park/BTK sayfası", "mode": "global_runner"}
+                if code == 404 or code >= 500:
+                    return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"HTTP {code}", "mode": "global_runner"}
+                if code in (403, 503):
+                    return {"root": root, "health": HEALTH_TR_CF_403, "code": code, "reason": f"Cloudflare HTTP {code}", "mode": "global_runner"}
+                if code == 200 and len(r.text) >= 800:
+                    return {"root": root, "health": HEALTH_TR_OPEN_200, "code": 200, "final_url": r.url, "reason": "Global HTTP 200", "mode": "global_runner"}
+                return {"root": root, "health": HEALTH_DEAD, "code": code, "reason": f"Boş yanıt ({len(r.text)}B)", "mode": "global_runner"}
+            except requests.exceptions.SSLError as e:
+                last_exc = e
+                if attempt == 0:
+                    time.sleep(0.35)
+                    continue
+            except Exception as e:
+                last_exc = e
+                break
+        return {"root": root, "health": HEALTH_DEAD, "code": 0, "reason": type(last_exc).__name__ if last_exc else "DEAD", "mode": "global_runner"}
 
     def _run_globalping_measurement(self, payload: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         headers = {"Content-Type": "application/json"}
@@ -655,17 +673,20 @@ class TurkeyAccessRadar:
         if not unique_roots:
             return {}
 
+        probe_sem = threading.Semaphore(24)
+
         if not self.in_github_actions:
             threads: List[threading.Thread] = []
             for rt in unique_roots:
                 def _run(u: str = rt) -> None:
-                    res = self._probe_local_tr(u)
+                    with probe_sem:
+                        res = self._probe_local_tr(u)
                     with self._lock:
                         self.cache[u] = res
                 t = threading.Thread(target=_run, daemon=True)
                 threads.append(t)
                 t.start()
-            deadline = time.time() + 4.8
+            deadline = time.time() + 25.0
             for t in threads:
                 rem = deadline - time.time()
                 if rem > 0:
@@ -677,7 +698,7 @@ class TurkeyAccessRadar:
                     if doh_st == 0 and doh_ips:
                         self.cache[rt] = {
                             "root": rt, "health": HEALTH_BTK_BLOCKED, "code": 0,
-                            "reason": "BTK DPI Zaman Aşımı (>4.8s)", "mode": self.mode
+                            "reason": "BTK DPI Zaman Aşımı (>25s)", "mode": self.mode
                         }
                     else:
                         self.cache[rt] = {
@@ -689,13 +710,14 @@ class TurkeyAccessRadar:
         runner_threads: List[threading.Thread] = []
         for rt in unique_roots:
             def _run_g(u: str = rt) -> None:
-                res = self._probe_runner_global(u)
+                with probe_sem:
+                    res = self._probe_runner_global(u)
                 with self._lock:
                     self.cache[u] = res
             t = threading.Thread(target=_run_g, daemon=True)
             runner_threads.append(t)
             t.start()
-        deadline = time.time() + 6.0
+        deadline = time.time() + 25.0
         for t in runner_threads:
             rem = deadline - time.time()
             if rem > 0:
@@ -810,25 +832,67 @@ def process_dizipals(
         total_score = base_score + prio_bonus + ver_bonus - (bad_dp_count * 25.0)
         scored.append((total_score, item, health, best_root, probe))
 
+    # En iyi aktif TR engelsiz DiziPal domainini tespit et
+    scored.sort(key=lambda x: x[0], reverse=True)
+    active_dizipal_url = "https://dizipal1.rest"
+    if probe_map.get("https://dizipal1.rest", {}).get("health") == HEALTH_TR_OPEN_200 and _deep_check_dizipal_content("https://dizipal1.rest"):
+        active_dizipal_url = "https://dizipal1.rest"
+    else:
+        for _, _, h, rt, _ in scored:
+            if h == HEALTH_TR_OPEN_200 and rt:
+                active_dizipal_url = rt
+                break
+
+    # Özel hızlı derlenen DiziPalOriginal.cs3 varsa #1 aday olarak enjekte et
+    if CUSTOM_DIZIPAL_CS3.exists() and CUSTOM_DIZIPAL_CS3.stat().st_size >= MIN_VALID_CS3_SIZE:
+        try:
+            custom_bytes = CUSTOM_DIZIPAL_CS3.read_bytes()
+            custom_info = inspect_cs3_bytes(custom_bytes, "DiziPalOriginal", "dizipal")
+            if custom_info:
+                c_man = custom_info.get("manifest") or {}
+                c_ver = int(c_man.get("version", 217) or 217)
+                c_item = {
+                    "name": "⭐ DiziPal",
+                    "internalName": "DiziPalOriginal",
+                    "version": c_ver,
+                    "status": 1,
+                    "language": "tr",
+                    "tvTypes": ["TvSeries", "Movie"],
+                    "authors": ["MrKonce", "keyiflerolsun"],
+                    "apiVersion": 1,
+                    "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
+                    "_source_name": "Özel Hızlı Derleme",
+                    "_source_priority": 0,
+                    "_norm_site": "dizipal",
+                    "_cs3_bytes": custom_bytes,
+                    "_manifest": c_man,
+                    "_roots": [active_dizipal_url],
+                }
+                c_probe = {"root": active_dizipal_url, "health": HEALTH_TR_OPEN_200, "reason": "Özel Paralel + Hızlı Poster Derlemesi", "mode": "custom_build"}
+                scored.insert(0, (999.0, c_item, HEALTH_TR_OPEN_200, active_dizipal_url, c_probe))
+        except Exception as e:
+            log("UYARI", f"Özel DiziPal cs3 okunamadı: {type(e).__name__}")
+
+    has_tr_open_200 = any(h == HEALTH_TR_OPEN_200 for _, _, h, _, _ in scored)
     has_tr_open = any(h in (HEALTH_TR_OPEN_200, HEALTH_TR_CF_403) for _, _, h, _, _ in scored)
+    max_dizipals = 1 if has_tr_open_200 else 2
     scored.sort(key=lambda x: x[0], reverse=True)
 
     final_dizipals: List[Dict[str, Any]] = []
     seen_manifest_names: Set[str] = set()
     seen_dp_domains: Set[str] = set()
-    active_dizipal_url = "https://dizipal1.rest"
 
     for score, item, health, best_root, probe in scored:
         manifest_name = str(item["_manifest"].get("name") or item.get("internalName") or "DiziPalOriginal").strip()
         src_name = item["_source_name"]
 
-        if len(final_dizipals) >= 3:
+        if len(final_dizipals) >= max_dizipals:
             broken_report.append({
                 "name": item.get("name"),
                 "internalName": manifest_name,
                 "source": src_name,
                 "domain": best_root or "-",
-                "reason": "DiziPal 3 yedek sınırını aştığı için elendi",
+                "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi",
             })
             continue
 
@@ -856,17 +920,17 @@ def process_dizipals(
         if best_root:
             seen_dp_domains.add(best_root)
         clean = dict(item)
-        clean["internalName"] = manifest_name
+        clean["internalName"] = "DiziPalOriginal" if len(final_dizipals) == 0 else manifest_name
         clean["_health"] = health
         clean["_domain"] = best_root or "-"
         clean["_probe"] = probe
 
         if len(final_dizipals) == 0:
             active_dizipal_url = best_root or active_dizipal_url
-            clean["name"] = "⭐ DiziPal [Aktif - TR Engelsiz]"
+            clean["name"] = "⭐ DiziPal"
             clean["status"] = 1
-            clean["description"] = f"🟢 [TR Doğrudan Açık: {active_dizipal_url}] Doğrulanmış güncel DiziPal."
-            log("DİZİPAL VIP", f"#1 Seçilen: {clean['name']} ({src_name}) -> {active_dizipal_url} [puan={score:.1f}]")
+            clean["description"] = f"🟢 [TR Doğrudan Açık: {active_dizipal_url}] Hızlı paralel yükleme ve tam poster desteği."
+            log("DİZİPAL VIP", f"#1 Seçilen: {clean['name']} ({src_name}, v{clean.get('version')}) -> {active_dizipal_url} [puan={score:.1f}]")
         else:
             tag = "CF" if health == HEALTH_TR_CF_403 else health
             clean["name"] = f"DiziPal [Yedek - {tag}]"

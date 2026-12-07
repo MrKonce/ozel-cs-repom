@@ -3,13 +3,13 @@
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziPalOriginal.cs3?v=117_a0c38e71",
     "status": 1,
     "version": 117,
-    "name": "⭐ DiziPal [Aktif - TR Engelsiz]",
+    "name": "⭐ DiziPal",
     "internalName": "DiziPalOriginal",
     "authors": [
       "keyiflerolsun",
       "muratcesmecioglu"
     ],
-    "description": "🟢 [TR Doğrudan Açık: https://dizipal1.rest] Doğrulanmış güncel DiziPal.",
+    "description": "🟢 [TR Doğrudan Açık: https://dizipal1.rest] Hızlı paralel yükleme ve tam poster desteği.",
     "fileSize": 44410,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "language": "tr",
@@ -21,17 +21,17 @@
     "apiVersion": 1
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziPalHub.cs3?v=29_dbdc3c87",
-    "status": 1,
-    "version": 29,
-    "name": "DiziPal [Yedek - TR_OPEN_200]",
-    "internalName": "DiziPalHub",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/AltiYuzAltmisAltiFilmIzle.cs3?v=8_a414e36c",
+    "status": 3,
+    "version": 8,
+    "name": "AltiYuzAltmisAltiFilmIzle",
+    "internalName": "AltiYuzAltmisAltiFilmIzle",
     "authors": [
       "Wiojelt"
     ],
-    "description": "🟢 [TR_OPEN_200: https://ddizipal.com] TurkSinema yedek DiziPal.",
-    "fileSize": 242650,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
+    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://666filmizle.org] Alti Yuz Altmis Alti Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 111863,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
       "Movie",
@@ -39,28 +39,8 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png",
     "apiVersion": 1
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipal.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 194609,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 28,
-    "internalName": "DiziPal",
-    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://dizipal1601.com] BigBullApp yedek DiziPal.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziPal.cs3?v=28_4ed52f10",
-    "name": "DiziPal [Yedek - CF]"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/aniarsiv.png",
@@ -229,7 +209,7 @@
     ],
     "version": 14,
     "internalName": "AsyaDizi",
-    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://asyadizi.com] AsyaDizi — Türkçe içerik",
+    "description": "🟢 [TR Doğrudan Açık: https://asyadizi.com] AsyaDizi — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/AsyaDizi.cs3?v=14_adf5c158",
     "name": "AsyaDizi"
   },
@@ -401,7 +381,7 @@
     ],
     "version": 12,
     "internalName": "CanliDizi",
-    "description": "🟢 [TR Doğrudan Açık: https://canlidizi.sbs] CanliDizi — Türkçe içerik",
+    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://canlidizi.sbs] CanliDizi — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliDizi.cs3?v=12_730dcd12",
     "name": "CanliDizi"
   },
@@ -519,7 +499,7 @@
     ],
     "version": 11,
     "internalName": "DDizimag",
-    "description": "🟢 [TR Doğrudan Açık: https://ddizimag2.icu] DDizimag — Türkçe içerik",
+    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://ddizimag2.icu] DDizimag — Türkçe içerik",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DDizimag.cs3?v=11_00abf949",
     "name": "DDizimag"
   },
@@ -561,6 +541,26 @@
     "description": "🟢 [TR Doğrudan Açık: https://dizibal.org] DiziBal — altyazılı yabancı dizi ve film arşivi",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziBal.cs3?v=12_d4a5d04e",
     "name": "DiziBal"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibol.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 180057,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DiziBol",
+    "description": "🟢 [TR Doğrudan Açık: https://dizibol.org] DiziBol — altyazılı yabancı dizi ve film arşivi",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziBol.cs3?v=8_d66306bd",
+    "name": "DiziBol"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibox.png",
@@ -737,23 +737,23 @@
     "name": "Dizilla"
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziMom.cs3?v=64_95ca49de",
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizimom.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 171498,
     "status": 1,
-    "version": 64,
-    "name": "DiziMom",
-    "internalName": "DiziMom",
-    "authors": [
-      "keyiflerolsun"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://www.dizidad.com] Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
-    "fileSize": 34839,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
     "tvTypes": [
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.plus&sz=%size%",
-    "apiVersion": 1
+    "version": 15,
+    "internalName": "DiziMom",
+    "description": "🟢 [TR Doğrudan Açık: https://ddizimom.biz] DiziMom — yabancı dizi izle, Türkçe dublaj & altyazı",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziMom.cs3?v=15_f22eb759",
+    "name": "DiziMom"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizipod.png",
@@ -2182,6 +2182,27 @@
       "Movie"
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/WioSpor.cs3?v=3_40e0cb4f",
+    "status": 1,
+    "version": 3,
+    "name": "WioSpor",
+    "internalName": "WioSpor",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://wiospor.live] WioSpor · Formula 1, MotoGP, Futbol, NFL ve Spor Arşivi tek eklentide.",
+    "fileSize": 145620,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
+    "language": "tr",
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png",
     "apiVersion": 1
   },
   {

@@ -276,6 +276,12 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
+    "name": "DiziPalHub",
+    "internalName": "DiziPalHub",
+    "source": "TurkSinema",
+    "reason": "Kara liste (Blacklist)"
+  },
+  {
     "name": "DmaxDrama",
     "internalName": "DmaxDrama",
     "source": "TurkSinema",
@@ -694,49 +700,49 @@
     "internalName": "DiziPalOriginal",
     "source": "TurkSinema",
     "domain": "https://ddizipal.com",
-    "reason": "Aynı manifest (DiziPalOriginal) veya domain (https://ddizipal.com) daha iyi adayla çakışıyor"
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
+  },
+  {
+    "name": "DiziPal",
+    "internalName": "DiziPal",
+    "source": "BigBullApp",
+    "domain": "https://dizipal1601.com",
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "Feroxx Kekik",
     "domain": "https://dizipal1601.com",
-    "reason": "DiziPal 3 yedek sınırını aştığı için elendi"
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPalOrijinal",
     "internalName": "DiziPalOrijinal",
     "source": "MRC Türkçe",
     "domain": "https://dizipal1596.com",
-    "reason": "DiziPal 3 yedek sınırını aştığı için elendi"
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "MRC Türkçe",
     "domain": "https://dizipal2150.com",
-    "reason": "DiziPal 3 yedek sınırını aştığı için elendi"
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPal2",
     "internalName": "DiziPal2",
     "source": "MRC Türkçe",
     "domain": "https://dizipal2150.com",
-    "reason": "DiziPal 3 yedek sınırını aştığı için elendi"
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "AileTV",
     "internalName": "AileTV",
     "source": "TurkSinema",
     "domain": "http://79.76.45.87",
-    "reason": "Ölü site elendi (NXDOMAIN)"
-  },
-  {
-    "name": "AltiYuzAltmisAltiFilmIzle",
-    "internalName": "AltiYuzAltmisAltiFilmIzle",
-    "source": "TurkSinema",
-    "domain": "https://666filmizle.org",
-    "reason": "Ölü site elendi (NXDOMAIN)"
+    "reason": "Ölü site elendi (ConnectTimeout)"
   },
   {
     "name": "AniArsiv",
@@ -910,15 +916,15 @@
     "name": "DiziBol",
     "internalName": "DiziBol",
     "source": "MRC Türkçe",
-    "domain": "https://dizibol.com",
-    "reason": "Tekilleştirme: 'DiziBol' (TurkSinema, TR_OPEN_200) seçildi"
+    "domain": "https://dizibol.org",
+    "reason": "Tekilleştirme: 'DiziBol' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBol",
     "internalName": "DiziBol",
-    "source": "BigBullApp",
-    "domain": "https://dizibol.org",
-    "reason": "Tekilleştirme: 'DiziBol' (TurkSinema, TR_OPEN_200) seçildi"
+    "source": "TurkSinema",
+    "domain": "https://dizibal.org",
+    "reason": "Tekilleştirme: 'DiziBol' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziboxIzle",
@@ -1014,23 +1020,23 @@
   {
     "name": "DiziMom",
     "internalName": "DiziMom",
-    "source": "MRC Türkçe",
-    "domain": "https://ddizimom.net",
-    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziMom",
-    "internalName": "DiziMom",
-    "source": "BigBullApp",
-    "domain": "https://ddizimom.biz",
-    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziMom",
-    "internalName": "DiziMom",
     "source": "TurkSinema",
     "domain": "https://ddizimom.biz",
-    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DiziMom",
+    "internalName": "DiziMom",
+    "source": "Feroxx Kekik",
+    "domain": "https://www.dizidad.com",
+    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DiziMom",
+    "internalName": "DiziMom",
+    "source": "MRC Türkçe",
+    "domain": "https://ddizimom.net",
+    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziPod",
@@ -1607,13 +1613,6 @@
     "reason": "Tekilleştirme: 'WebteIzle' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
-    "name": "WioSpor",
-    "internalName": "WioSpor",
-    "source": "TurkSinema",
-    "domain": "https://wiospor.live",
-    "reason": "Ölü site elendi (NXDOMAIN)"
-  },
-  {
     "name": "YabanciDizi",
     "internalName": "YabanciDizi",
     "source": "MRC Türkçe",
@@ -1633,13 +1632,6 @@
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
     "reason": "Aynı domain (https://dizilla.la) daha yüksek puanlı başka bir eklenti tarafından alındı"
-  },
-  {
-    "name": "DiziBol",
-    "internalName": "DiziBol",
-    "source": "TurkSinema",
-    "domain": "https://dizibal.org",
-    "reason": "Aynı domain (https://dizibal.org) daha yüksek puanlı başka bir eklenti tarafından alındı"
   },
   {
     "name": "DiziFilmIzle",

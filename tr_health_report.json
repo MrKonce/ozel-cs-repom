@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-07T17:48:14.272481+00:00",
+  "generated_at_utc": "2026-12-07T18:08:13.851549+00:00",
   "radar_mode": "local_tr_isp",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 104,
-    "TR_OPEN_CF_403": 3,
-    "BTK_BLOCKED": 7
+    "TR_OPEN_200": 103,
+    "BTK_BLOCKED": 10,
+    "TR_OPEN_CF_403": 2
   },
-  "eliminated_or_dedup_count": 252,
+  "eliminated_or_dedup_count": 251,
   "plugins": [
     {
-      "name": "⭐ DiziPal [Aktif - TR Engelsiz]",
+      "name": "⭐ DiziPal",
       "internalName": "DiziPalOriginal",
       "source": "Feroxx Kekik",
       "health": "TR_OPEN_200",
@@ -18,20 +18,12 @@
       "reason": "TR Doğrudan Açık (HTTP 200)"
     },
     {
-      "name": "DiziPal [Yedek - TR_OPEN_200]",
-      "internalName": "DiziPalHub",
+      "name": "AltiYuzAltmisAltiFilmIzle",
+      "internalName": "AltiYuzAltmisAltiFilmIzle",
       "source": "TurkSinema",
-      "health": "TR_OPEN_200",
-      "domain": "https://ddizipal.com",
-      "reason": "TR Doğrudan Açık (HTTP 200)"
-    },
-    {
-      "name": "DiziPal [Yedek - CF]",
-      "internalName": "DiziPal",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_CF_403",
-      "domain": "https://dizipal1601.com",
-      "reason": "Cloudflare HTTP 403"
+      "health": "BTK_BLOCKED",
+      "domain": "https://666filmizle.org",
+      "reason": "BTK DNS Zehirlemesi (192.168.1.1)"
     },
     {
       "name": "AniArsiv",
@@ -101,9 +93,9 @@
       "name": "AsyaDizi",
       "internalName": "AsyaDizi",
       "source": "BigBullApp",
-      "health": "BTK_BLOCKED",
+      "health": "TR_OPEN_200",
       "domain": "https://asyadizi.com",
-      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
+      "reason": "TR Doğrudan Açık (HTTP 200)"
     },
     {
       "name": "Asyadizileriizle",
@@ -173,9 +165,9 @@
       "name": "CanliDizi",
       "internalName": "CanliDizi",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "BTK_BLOCKED",
       "domain": "https://canlidizi.sbs",
-      "reason": "TR Doğrudan Açık (HTTP 200)"
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
     },
     {
       "name": "CanliTV",
@@ -221,9 +213,9 @@
       "name": "DDizimag",
       "internalName": "DDizimag",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "BTK_BLOCKED",
       "domain": "https://ddizimag2.icu",
-      "reason": "TR Doğrudan Açık (HTTP 200)"
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
     },
     {
       "name": "Diziasia",
@@ -239,6 +231,14 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibal.org",
+      "reason": "TR Doğrudan Açık (HTTP 200)"
+    },
+    {
+      "name": "DiziBol",
+      "internalName": "DiziBol",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://dizibol.org",
       "reason": "TR Doğrudan Açık (HTTP 200)"
     },
     {
@@ -316,9 +316,9 @@
     {
       "name": "DiziMom",
       "internalName": "DiziMom",
-      "source": "Feroxx Kekik",
+      "source": "BigBullApp",
       "health": "TR_OPEN_200",
-      "domain": "https://www.dizidad.com",
+      "domain": "https://ddizimom.biz",
       "reason": "TR Doğrudan Açık (HTTP 200)"
     },
     {
@@ -407,7 +407,7 @@
       "source": "BigBullApp",
       "health": "BTK_BLOCKED",
       "domain": "https://www.filmizyon.net",
-      "reason": "BTK DPI Zaman Aşımı (>4.8s)"
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
     },
     {
       "name": "FilmKovasi",
@@ -455,7 +455,7 @@
       "source": "BigBullApp",
       "health": "BTK_BLOCKED",
       "domain": "https://www.fullhdfilmizlesene.now",
-      "reason": "BTK DPI Zaman Aşımı (>4.8s)"
+      "reason": "BTK DPI/Bağlantı Engeli (ReadTimeout)"
     },
     {
       "name": "HDFilmCehennemi",
@@ -904,6 +904,14 @@
       "health": "BTK_BLOCKED",
       "domain": "https://wfilmizle.pro",
       "reason": "BTK DPI/Bağlantı Engeli (SSLError)"
+    },
+    {
+      "name": "WioSpor",
+      "internalName": "WioSpor",
+      "source": "TurkSinema",
+      "health": "BTK_BLOCKED",
+      "domain": "https://wiospor.live",
+      "reason": "BTK DNS Zehirlemesi (192.168.1.1)"
     },
     {
       "name": "Yabancidizi",
