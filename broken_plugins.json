@@ -698,22 +698,15 @@
   {
     "name": "DiziPalOriginal",
     "internalName": "DiziPalOriginal",
-    "source": "TurkSinema",
-    "domain": "https://ddizipal.com",
-    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
-  },
-  {
-    "name": "DiziPal",
-    "internalName": "DiziPal",
-    "source": "BigBullApp",
-    "domain": "https://dizipal1601.com",
+    "source": "Feroxx Kekik",
+    "domain": "https://dizipal1.rest",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "Feroxx Kekik",
-    "domain": "https://dizipal1601.com",
+    "domain": "https://dizipal1595.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
@@ -721,6 +714,20 @@
     "internalName": "DiziPalOrijinal",
     "source": "MRC Türkçe",
     "domain": "https://dizipal1596.com",
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
+  },
+  {
+    "name": "DiziPalOriginal",
+    "internalName": "DiziPalOriginal",
+    "source": "TurkSinema",
+    "domain": "https://dizipal2225.com",
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
+  },
+  {
+    "name": "DiziPal",
+    "internalName": "DiziPal",
+    "source": "BigBullApp",
+    "domain": "https://dizipal1601.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
@@ -745,11 +752,18 @@
     "reason": "Ölü site elendi (ConnectTimeout)"
   },
   {
+    "name": "AltiYuzAltmisAltiFilmIzle",
+    "internalName": "AltiYuzAltmisAltiFilmIzle",
+    "source": "TurkSinema",
+    "domain": "https://666filmizle.org",
+    "reason": "Ölü site elendi (ConnectionError)"
+  },
+  {
     "name": "AniArsiv",
     "internalName": "AniArsiv",
     "source": "TurkSinema",
     "domain": "https://aniarsiv.com",
-    "reason": "Tekilleştirme: 'AniArsiv' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'AniArsiv' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "AnimeciX",
@@ -805,7 +819,7 @@
     "internalName": "AsyaWatch",
     "source": "MRC Türkçe",
     "domain": "https://asyawatch.com",
-    "reason": "Tekilleştirme: 'AsyaWatch' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'AsyaWatch' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "Atv",
@@ -841,6 +855,13 @@
     "source": "MRC Türkçe",
     "domain": "https://www.birasyadizi.cx",
     "reason": "Tekilleştirme: 'BirAsyaDizi' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "CanliDizi",
+    "internalName": "CanliDizi",
+    "source": "BigBullApp",
+    "domain": "https://canlidizi.sbs",
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "CanliTV",
@@ -901,86 +922,93 @@
   {
     "name": "DiziBal",
     "internalName": "DiziBal",
-    "source": "MRC Türkçe",
+    "source": "BigBullApp",
     "domain": "https://dizibal.org",
-    "reason": "Tekilleştirme: 'DiziBal' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziBal' (TurkSinema, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBal",
     "internalName": "DiziBal",
-    "source": "TurkSinema",
-    "domain": "https://dizibal.org",
-    "reason": "Tekilleştirme: 'DiziBal' (BigBullApp, TR_OPEN_200) seçildi"
+    "source": "MRC Türkçe",
+    "domain": "https://dizibal.com",
+    "reason": "Tekilleştirme: 'DiziBal' (TurkSinema, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DiziBol",
+    "internalName": "DiziBol",
+    "source": "BigBullApp",
+    "domain": "https://dizibol.org",
+    "reason": "Tekilleştirme: 'DiziBol' (TurkSinema, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBol",
     "internalName": "DiziBol",
     "source": "MRC Türkçe",
-    "domain": "https://dizibol.org",
-    "reason": "Tekilleştirme: 'DiziBol' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziBol",
-    "internalName": "DiziBol",
-    "source": "TurkSinema",
-    "domain": "https://dizibal.org",
-    "reason": "Tekilleştirme: 'DiziBol' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziboxIzle",
-    "internalName": "DiziboxIzle",
-    "source": "BigBullApp",
-    "domain": "https://diziboxizle.com",
-    "reason": "Tekilleştirme: 'Dizibox' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://dizibol.com",
+    "reason": "Tekilleştirme: 'DiziBol' (TurkSinema, TR_OPEN_200) seçildi"
   },
   {
     "name": "DDiziBox",
     "internalName": "DDiziBox",
     "source": "BigBullApp",
     "domain": "https://ddizibox.org",
-    "reason": "Tekilleştirme: 'Dizibox' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "Dizibox",
+    "internalName": "Dizibox",
+    "source": "BigBullApp",
+    "domain": "https://www.dizibox.live",
+    "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBox",
     "internalName": "DiziBox",
     "source": "Feroxx Kekik",
     "domain": "https://www.dizibox.live",
-    "reason": "Tekilleştirme: 'Dizibox' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBox",
     "internalName": "DiziBox",
     "source": "MRC Türkçe",
-    "domain": "https://www.dizibox.com",
-    "reason": "Tekilleştirme: 'Dizibox' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://www.dizibox.de",
+    "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziBox",
     "internalName": "DiziBox",
     "source": "TurkSinema",
     "domain": "https://www.dizibox.live",
-    "reason": "Tekilleştirme: 'Dizibox' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DiziCehennemi",
+    "internalName": "DiziCehennemi",
+    "source": "BigBullApp",
+    "domain": "https://dizicehennemi.sbs",
+    "reason": "Ölü site elendi (HTTP 503)"
   },
   {
     "name": "DiziFilmIzle",
     "internalName": "DiziFilmIzle",
-    "source": "BigBullApp",
-    "domain": "https://dizifilmizle.to",
-    "reason": "Tekilleştirme: 'DiziFilmIzle' (TurkSinema, TR_OPEN_200) seçildi"
+    "source": "TurkSinema",
+    "domain": "https://dizirella.one",
+    "reason": "Tekilleştirme: 'DiziFilmIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "Dizigom",
     "internalName": "Dizigom",
     "source": "BigBullApp",
     "domain": "https://dizigom2.biz",
-    "reason": "Ölü site elendi (HTTP 503)"
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "DiziGom",
     "internalName": "DiziGom",
     "source": "MRC Türkçe",
     "domain": "https://www.dizigom.news",
-    "reason": "Ölü site elendi (HTTP 503)"
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "DiziKorea",
@@ -1016,27 +1044,27 @@
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
     "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DiziMom",
+    "internalName": "DiziMom",
+    "source": "BigBullApp",
+    "domain": "https://ddizimom.biz",
+    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "DiziMom",
     "internalName": "DiziMom",
     "source": "TurkSinema",
     "domain": "https://ddizimom.biz",
-    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziMom",
-    "internalName": "DiziMom",
-    "source": "Feroxx Kekik",
-    "domain": "https://www.dizidad.com",
-    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "DiziMom",
     "internalName": "DiziMom",
     "source": "MRC Türkçe",
     "domain": "https://ddizimom.net",
-    "reason": "Tekilleştirme: 'DiziMom' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziMom' (Feroxx Kekik, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "DiziPod",
@@ -1056,7 +1084,7 @@
     "name": "DiziRella",
     "internalName": "DiziRella",
     "source": "TurkSinema",
-    "domain": "https://dizibal.org",
+    "domain": "https://dizirella.one",
     "reason": "Tekilleştirme: 'Dizirella' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
@@ -1071,21 +1099,21 @@
     "internalName": "DiziYou",
     "source": "TurkSinema",
     "domain": "https://www.diziyou.love",
-    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DiziYou",
-    "internalName": "DiziYou",
-    "source": "MRC Türkçe",
-    "domain": "https://www.diziyou.love",
-    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "DiziYou",
     "internalName": "DiziYou",
     "source": "Feroxx Kekik",
     "domain": "https://www.diziyou.one",
-    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_CF_403) seçildi"
+  },
+  {
+    "name": "DiziYou",
+    "internalName": "DiziYou",
+    "source": "MRC Türkçe",
+    "domain": "https://www.diziyou.love",
+    "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "DMax",
@@ -1113,7 +1141,7 @@
     "internalName": "FilmIzyon",
     "source": "MRC Türkçe",
     "domain": "https://filmizyon.net",
-    "reason": "Tekilleştirme: 'Filmizyon' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Filmizyon' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "FilmMakinesi",
@@ -1176,42 +1204,49 @@
     "internalName": "FullHDFilmizlesene",
     "source": "TurkSinema",
     "domain": "https://www.fullhdfilmizlesene.now",
-    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "FullHDFilmizlesene",
     "internalName": "FullHDFilmizlesene",
     "source": "Feroxx Kekik",
     "domain": "https://www.fullhdfilmizlesene.now",
-    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "FullHDFilmizlesene",
     "internalName": "FullHDFilmizlesene",
     "source": "MRC Türkçe",
     "domain": "https://www.fullhdfilmizlesene.now",
-    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'FullHDFilmizlesene' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "HDFilmCehennemi",
+    "internalName": "HDFilmCehennemi",
+    "source": "BigBullApp",
+    "domain": "https://www.hdfilmcehennemi.nl",
+    "reason": "Ölü site elendi (Boş yanıt (1714B))"
   },
   {
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "source": "Feroxx Kekik",
     "domain": "https://hdfilmcehennemi.la",
-    "reason": "Tekilleştirme: 'HDFilmCehennemi' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Ölü site elendi (Boş yanıt (1714B))"
   },
   {
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "source": "MRC Türkçe",
     "domain": "https://www.hdfilmcehennemi.nl",
-    "reason": "Tekilleştirme: 'HDFilmCehennemi' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Ölü site elendi (Boş yanıt (1714B))"
   },
   {
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "source": "TurkSinema",
     "domain": "https://www.hdfilmcehennemi.nl",
-    "reason": "Tekilleştirme: 'HDFilmCehennemi' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Ölü site elendi (Boş yanıt (1714B))"
   },
   {
     "name": "HdFilmCehennemi2",
@@ -1242,60 +1277,60 @@
     "reason": "Tekilleştirme: 'HDFilmDelisi' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
-    "name": "HDFilmizleBest",
-    "internalName": "HDFilmizleBest",
+    "name": "HDFilmizle",
+    "internalName": "HDFilmizle",
     "source": "BigBullApp",
-    "domain": "https://www.hdfilmizle.best",
-    "reason": "Tekilleştirme: 'HDFilmDiziIzle' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://www.hdfilmizle.ink",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "HDFilmIzleInk",
     "internalName": "HDFilmIzleInk",
     "source": "TurkSinema",
-    "domain": "https://www.hdfilmizle.live",
-    "reason": "Tekilleştirme: 'HDFilmDiziIzle' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://www.hdfilmizle.ink",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "HDFilmIzleVip",
     "internalName": "HDFilmIzleVip",
     "source": "TurkSinema",
-    "domain": "https://www.hdfilmizle.live",
-    "reason": "Tekilleştirme: 'HDFilmDiziIzle' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://www.hdfilmizle.ink",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "HDFilmizleBest",
     "internalName": "HDFilmizleBest",
     "source": "TurkSinema",
     "domain": "https://www.hdfilmizle.best",
-    "reason": "Tekilleştirme: 'HDFilmDiziIzle' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
-    "name": "HDFilmizle",
-    "internalName": "HDFilmizle",
+    "name": "HDFilmDiziIzle",
+    "internalName": "HDFilmDiziIzle",
     "source": "BigBullApp",
-    "domain": "https://www.hdfilmizle.ink",
-    "reason": "Tekilleştirme: 'HDFilmDiziIzle' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://www.hdfilmdiziizle.com",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "InatBoxBC",
+    "internalName": "InatBoxBC",
+    "source": "MRC Türkçe",
+    "domain": "https://ironsdk.net",
+    "reason": "Tekilleştirme: 'InatTV' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "InatBox",
     "internalName": "InatBox",
     "source": "TurkSinema",
     "domain": "https://ironsdk.net",
-    "reason": "Tekilleştirme: 'InatBoxBC' (MRC Türkçe, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'InatTV' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "InatBox",
     "internalName": "InatBox",
     "source": "Feroxx Kekik",
     "domain": "https://diziboxen.help",
-    "reason": "Tekilleştirme: 'InatBoxBC' (MRC Türkçe, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "InatTV",
-    "internalName": "InatTV",
-    "source": "BigBullApp",
-    "domain": "https://sprbox.top",
-    "reason": "Tekilleştirme: 'InatBoxBC' (MRC Türkçe, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'InatTV' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "JetFilmizle",
@@ -1330,21 +1365,21 @@
     "internalName": "KultFilmler",
     "source": "Feroxx Kekik",
     "domain": "https://kultfilmler.net",
-    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "KultFilmler",
     "internalName": "KultFilmler",
     "source": "MRC Türkçe",
     "domain": "https://kultfilmler.net",
-    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "KultFilmler",
     "internalName": "KultFilmler",
     "source": "TurkSinema",
     "domain": "https://kultfilmler.net",
-    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Kultfilmler' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "MinikaCocuk",
@@ -1372,7 +1407,7 @@
     "internalName": "OnePaceTR",
     "source": "TurkSinema",
     "domain": "https://onepacetr.net",
-    "reason": "Tekilleştirme: 'Onepacetr' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Onepacetr' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "RareFilmm",
@@ -1407,21 +1442,21 @@
     "internalName": "SelcukFlix",
     "source": "TurkSinema",
     "domain": "https://selcukflix.app",
-    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "SelcukFlix",
     "internalName": "SelcukFlix",
     "source": "Feroxx Kekik",
     "domain": "https://selcukflix.app",
-    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "SelcukFlix",
     "internalName": "SelcukFlix",
     "source": "MRC Türkçe",
-    "domain": "https://selcukflix.app",
-    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_200) seçildi"
+    "domain": "https://selcukflix.co",
+    "reason": "Tekilleştirme: 'SelcukFlix' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "SetFilmIzle",
@@ -1536,6 +1571,13 @@
     "reason": "Tekilleştirme: 'TLCtr' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
+    "name": "TrAnimeIzle",
+    "internalName": "TrAnimeIzle",
+    "source": "TurkSinema",
+    "domain": "https://www.tranimeizle.live",
+    "reason": "Ölü site elendi (HTTP 404)"
+  },
+  {
     "name": "TRasyalog",
     "internalName": "TRasyalog",
     "source": "Feroxx Kekik",
@@ -1589,42 +1631,56 @@
     "internalName": "WebdramaTurkey2",
     "source": "Feroxx Kekik",
     "domain": "https://webdramaturkey2.com",
-    "reason": "Tekilleştirme: 'WebdramaTurkey2' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'WebdramaTurkey2' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "WebdramaTurkey2",
     "internalName": "WebdramaTurkey2",
     "source": "MRC Türkçe",
     "domain": "https://webdramaturkey2.com",
-    "reason": "Tekilleştirme: 'WebdramaTurkey2' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'WebdramaTurkey2' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "WebteIzle",
     "internalName": "WebteIzle",
     "source": "Feroxx Kekik",
     "domain": "https://webteizle.info",
-    "reason": "Tekilleştirme: 'WebteIzle' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Tekilleştirme: 'WebteIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "WebteIzle",
     "internalName": "WebteIzle",
     "source": "TurkSinema",
     "domain": "https://webteizle.info",
-    "reason": "Tekilleştirme: 'WebteIzle' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Tekilleştirme: 'WebteIzle' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "Wfilmizle",
+    "internalName": "Wfilmizle",
+    "source": "TurkSinema",
+    "domain": "https://wfilmizle.pro",
+    "reason": "Ölü site elendi (SSLError)"
+  },
+  {
+    "name": "WioSpor",
+    "internalName": "WioSpor",
+    "source": "TurkSinema",
+    "domain": "https://wiospor.live",
+    "reason": "Ölü site elendi (ConnectionError)"
   },
   {
     "name": "YabanciDizi",
     "internalName": "YabanciDizi",
     "source": "MRC Türkçe",
     "domain": "https://yabancidizi.news",
-    "reason": "Tekilleştirme: 'Yabancidizi' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Yabancidizi' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "YabanciDizi",
     "internalName": "YabanciDizi",
     "source": "TurkSinema",
     "domain": "https://ybncidizi.com",
-    "reason": "Tekilleştirme: 'Yabancidizi' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Yabancidizi' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "Sinefy",
@@ -1634,10 +1690,17 @@
     "reason": "Aynı domain (https://dizilla.la) daha yüksek puanlı başka bir eklenti tarafından alındı"
   },
   {
-    "name": "DiziFilmIzle",
-    "internalName": "DiziFilmIzle",
+    "name": "DiziBal",
+    "internalName": "DiziBal",
     "source": "TurkSinema",
-    "domain": "https://dizibal.org",
-    "reason": "Aynı domain (https://dizibal.org) daha yüksek puanlı başka bir eklenti tarafından alındı"
+    "domain": "https://dizirella.one",
+    "reason": "Aynı domain (https://dizirella.one) daha yüksek puanlı başka bir eklenti tarafından alındı"
+  },
+  {
+    "name": "DiziBol",
+    "internalName": "DiziBol",
+    "source": "TurkSinema",
+    "domain": "https://dizirella.one",
+    "reason": "Aynı domain (https://dizirella.one) daha yüksek puanlı başka bir eklenti tarafından alındı"
   }
 ]
