@@ -382,26 +382,23 @@
     "name": "CanliTV"
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CizgiMax.cs3?v=11_50a1a08f",
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgimax.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 195819,
     "status": 1,
-    "version": 11,
-    "name": "CizgiMax",
-    "internalName": "CizgiMax",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://cizgimax.online] Cizgi Max · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 147265,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+    "authors": [
+      "F0Rextasy"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
-    "apiVersion": 1
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 23,
+    "internalName": "Cizgimax",
+    "description": "🟢 [TR Doğrudan Açık: https://cizgimax.online] ÇizgiMax — çizgi film, anime ve dizi izle",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Cizgimax.cs3?v=23_9561cc22",
+    "name": "Cizgimax"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/cizgisite.png",
@@ -868,26 +865,6 @@
     "description": "🟢 [TR Doğrudan Açık: https://dramadizilerim1.com] DramaDizilerim — dikey mini dizi & kısa dizi arşivi, Türkçe dublaj/altyazılı",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaDizilerim.cs3?v=18_56728b7e",
     "name": "DramaDizilerim"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=1_9d928db3",
-    "status": 1,
-    "version": 1,
-    "name": "DramaVakti",
-    "internalName": "DramaVakti",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://dramavakti.com] DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
-    "fileSize": 114170,
-    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dramavakti.png",
-    "apiVersion": 1
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmekseni.png",
@@ -1591,25 +1568,6 @@
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://roketdizi.life] RoketDizi — yabancı dizi & film, Türkçe dublaj/altyazı",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/RoketDizi.cs3?v=9_39b4e7e7",
     "name": "RoketDizi"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/seicode.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 172175,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Anime"
-    ],
-    "version": 6,
-    "internalName": "SeiCode",
-    "description": "🟢 [TR Doğrudan Açık: https://seicode.net] SeiCode Türkçe altyazılı anime arşivi",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SeiCode.cs3?v=6_b13b1551",
-    "name": "SeiCode"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.png",

@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-08T06:02:55.074936+00:00",
+  "generated_at_utc": "2026-12-08T22:54:17.057168+00:00",
   "radar_mode": "globalping_tr_probe",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 92,
+    "TR_OPEN_200": 90,
     "TR_OPEN_CF_403": 19
   },
-  "eliminated_or_dedup_count": 256,
+  "eliminated_or_dedup_count": 258,
   "plugins": [
     {
       "name": "⭐ DiziPal",
@@ -38,7 +38,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://animeler.live",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "AnimeTR",
@@ -142,7 +142,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://belgeselx.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "BirAsyaDizi",
@@ -166,15 +166,15 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://canli.edessatv.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
-      "name": "CizgiMax",
-      "internalName": "CizgiMax",
-      "source": "TurkSinema",
+      "name": "Cizgimax",
+      "internalName": "Cizgimax",
+      "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://cizgimax.online",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "CizgiSite",
@@ -190,7 +190,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://cizgivedizi.net",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Ddizi",
@@ -230,7 +230,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibol.org",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "DiziboxIzle",
@@ -238,7 +238,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://diziboxizle.com",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "DiziCaN",
@@ -262,7 +262,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizifilmizle.to",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Dizigecesi",
@@ -278,7 +278,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizigom2.biz",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Diziizle",
@@ -326,7 +326,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://ddizimom.biz",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "DiziPod",
@@ -366,14 +366,6 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dramadizilerim1.com",
-      "reason": "Global HTTP 200"
-    },
-    {
-      "name": "DramaVakti",
-      "internalName": "DramaVakti",
-      "source": "TurkSinema",
-      "health": "TR_OPEN_200",
-      "domain": "https://dramavakti.com",
       "reason": "Global HTTP 200"
     },
     {
@@ -630,7 +622,7 @@
       "source": "MRC Türkçe",
       "health": "TR_OPEN_200",
       "domain": "https://api.openani.me",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "PuhuTV",
@@ -654,7 +646,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://a.psrectv80.xyz",
-      "reason": "TR ISP Açık HTTP 301 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 301 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "RoketDizi",
@@ -663,14 +655,6 @@
       "health": "TR_OPEN_CF_403",
       "domain": "https://roketdizi.life",
       "reason": "Cloudflare HTTP 403"
-    },
-    {
-      "name": "SeiCode",
-      "internalName": "SeiCode",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_200",
-      "domain": "https://seicode.net",
-      "reason": "Global HTTP 200"
     },
     {
       "name": "SelcukFlix",

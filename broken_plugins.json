@@ -24,12 +24,6 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "Dizibaba",
-    "internalName": "Dizibaba",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
     "name": "DiziBak",
     "internalName": "DiziBak",
     "source": "BigBullApp",
@@ -38,18 +32,6 @@
   {
     "name": "DiziDad",
     "internalName": "DiziDad",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "Dizifon",
-    "internalName": "Dizifon",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "Dizimanya",
-    "internalName": "Dizimanya",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -66,6 +48,24 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
+    "name": "Dizibaba",
+    "internalName": "Dizibaba",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
+    "name": "Dizifon",
+    "internalName": "Dizifon",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
+    "name": "Dizimanya",
+    "internalName": "Dizimanya",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
     "name": "DramaDunyam",
     "internalName": "DramaDunyam",
     "source": "BigBullApp",
@@ -78,14 +78,14 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmciBaba",
-    "internalName": "FilmciBaba",
+    "name": "FilmDozu",
+    "internalName": "FilmDozu",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmDozu",
-    "internalName": "FilmDozu",
+    "name": "FilmciBaba",
+    "internalName": "FilmciBaba",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -866,9 +866,16 @@
   {
     "name": "CizgiMax",
     "internalName": "CizgiMax",
+    "source": "TurkSinema",
+    "domain": "https://cizgimax.online",
+    "reason": "Tekilleştirme: 'Cizgimax' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "CizgiMax",
+    "internalName": "CizgiMax",
     "source": "Feroxx Kekik",
     "domain": "https://cizgimax.online",
-    "reason": "Tekilleştirme: 'CizgiMax' (TurkSinema, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Cizgimax' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "CizgiSite",
@@ -1114,6 +1121,13 @@
     "source": "MRC Türkçe",
     "domain": "https://dramadizilerim1.com",
     "reason": "Tekilleştirme: 'DramaDizilerim' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "DramaVakti",
+    "internalName": "DramaVakti",
+    "source": "TurkSinema",
+    "domain": "https://dramavakti.com",
+    "reason": "Ölü site elendi (HTTP 503)"
   },
   {
     "name": "FilmIzyon",
