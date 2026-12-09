@@ -746,7 +746,7 @@
     ],
     "version": 21,
     "internalName": "Dizilla",
-    "description": "🟢 [TR Doğrudan Açık: https://dizilla.la] Dizilla — yabancı dizi izle ( mirror'ı)",
+    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://dizilla.la] Dizilla — yabancı dizi izle ( mirror'ı)",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizilla.cs3?v=21_c1ebdb77",
     "name": "Dizilla"
   },
@@ -1185,7 +1185,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/icons/izlefilm.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 167447,
+    "fileSize": 167683,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1194,10 +1194,10 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "IzleFilm",
     "description": "🟢 [TR Doğrudan Açık: https://izlefilm.net] IzleFilm — Full HD Türkçe dublaj/altyazılı film arşivi",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleFilm.cs3?v=11_902e11fd",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleFilm.cs3?v=12_fa1e07c9",
     "name": "IzleFilm"
   },
   {
@@ -1472,22 +1472,22 @@
     "name": "OnlineFilmizle"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=openani.me&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/icons/openanime.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 35174,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 182733,
     "status": 1,
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": 15,
+    "version": 1,
     "internalName": "OpenAnime",
-    "description": "🟢 [TR Doğrudan Açık: https://api.openani.me] OpenAnime - Açık kaynaklı yüksek kaliteli anime izleme platformu.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/OpenAnime.cs3?v=15_3e171b47",
+    "description": "🟢 [TR Doğrudan Açık: https://api.openani.me] OpenAnime — 4K dahil Türkçe fansublu anime arşivi",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/OpenAnime.cs3?v=1_c3bec3a4",
     "name": "OpenAnime"
   },
   {

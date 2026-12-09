@@ -1015,21 +1015,21 @@
     "internalName": "Dizilla",
     "source": "TurkSinema",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "Feroxx Kekik",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "DiziMom",
@@ -1270,13 +1270,6 @@
     "reason": "Tekilleştirme: 'HDFilmDelisi' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
-    "name": "HDFilmizle",
-    "internalName": "HDFilmizle",
-    "source": "BigBullApp",
-    "domain": "https://www.hdfilmizle.ink",
-    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
     "name": "HDFilmIzleInk",
     "internalName": "HDFilmIzleInk",
     "source": "TurkSinema",
@@ -1401,6 +1394,13 @@
     "source": "TurkSinema",
     "domain": "https://onepacetr.net",
     "reason": "Tekilleştirme: 'Onepacetr' (BigBullApp, TR_OPEN_CF_403) seçildi"
+  },
+  {
+    "name": "OpenAnime",
+    "internalName": "OpenAnime",
+    "source": "MRC Türkçe",
+    "domain": "https://api.openani.me",
+    "reason": "Tekilleştirme: 'OpenAnime' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "RareFilmm",
@@ -1652,7 +1652,7 @@
     "internalName": "Wfilmizle",
     "source": "TurkSinema",
     "domain": "https://wfilmizle.pro",
-    "reason": "Ölü site elendi (SSLError)"
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "WioSpor",
