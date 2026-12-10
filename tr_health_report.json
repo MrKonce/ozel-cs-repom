@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-10T02:02:08.562267+00:00",
+  "generated_at_utc": "2026-12-10T21:43:26.952009+00:00",
   "radar_mode": "globalping_tr_probe",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 89,
-    "TR_OPEN_CF_403": 19
+    "TR_OPEN_200": 86,
+    "TR_OPEN_CF_403": 23
   },
-  "eliminated_or_dedup_count": 259,
+  "eliminated_or_dedup_count": 258,
   "plugins": [
     {
       "name": "⭐ DiziPal",
@@ -30,7 +30,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://animecix.tv",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "Animeler",
@@ -78,7 +78,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://asyaanimeleri.top",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "AsyaDizi",
@@ -158,7 +158,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://canli.edessatv.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Cizgimax",
@@ -214,7 +214,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibal.org",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "DiziBol",
@@ -270,7 +270,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizigom2.biz",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Diziizle",
@@ -444,9 +444,17 @@
       "name": "FullHDFilmizlesene",
       "internalName": "FullHDFilmizlesene",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "TR_OPEN_CF_403",
       "domain": "https://www.fullhdfilmizlesene.now",
-      "reason": "Global HTTP 200"
+      "reason": "Cloudflare HTTP 403"
+    },
+    {
+      "name": "HDFilmCehennemi",
+      "internalName": "HDFilmCehennemi",
+      "source": "Feroxx Kekik",
+      "health": "TR_OPEN_CF_403",
+      "domain": "https://hdfilmcehennemi.la",
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "HDFilmCehennemi2",
@@ -508,9 +516,9 @@
       "name": "JetFilmizle",
       "internalName": "JetFilmizle",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "TR_OPEN_CF_403",
       "domain": "https://jetfilmizle.eu",
-      "reason": "Global HTTP 200"
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "KanalD",
@@ -651,10 +659,10 @@
     {
       "name": "SelcukFlix",
       "internalName": "SelcukFlix",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_CF_403",
-      "domain": "https://selcukflix.app",
-      "reason": "Cloudflare HTTP 403"
+      "source": "MRC Türkçe",
+      "health": "TR_OPEN_200",
+      "domain": "https://selcukflix.co",
+      "reason": "Global HTTP 200"
     },
     {
       "name": "SetFilmIzle",
@@ -668,9 +676,9 @@
       "name": "Sezonlukdizi",
       "internalName": "Sezonlukdizi",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "TR_OPEN_CF_403",
       "domain": "https://sezonlukdizi.cc",
-      "reason": "Global HTTP 200"
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "ShowTV",
@@ -708,9 +716,9 @@
       "name": "Sinemetrik",
       "internalName": "Sinemetrik",
       "source": "BigBullApp",
-      "health": "TR_OPEN_CF_403",
+      "health": "TR_OPEN_200",
       "domain": "https://www.sinemetrik.com",
-      "reason": "Cloudflare HTTP 403"
+      "reason": "Global HTTP 200"
     },
     {
       "name": "Sinewix",
@@ -764,9 +772,9 @@
       "name": "TrDiziIzle",
       "internalName": "TrDiziIzle",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "TR_OPEN_CF_403",
       "domain": "https://www.trdiziizle.tv",
-      "reason": "Global HTTP 200"
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "TRT1",
@@ -852,9 +860,9 @@
       "name": "WebteIzle",
       "internalName": "WebteIzle",
       "source": "BigBullApp",
-      "health": "TR_OPEN_200",
+      "health": "TR_OPEN_CF_403",
       "domain": "https://webteizle.info",
-      "reason": "Global HTTP 200"
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "Yabancidizi",

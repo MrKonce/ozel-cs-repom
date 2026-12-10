@@ -1057,9 +1057,30 @@
     ],
     "version": 16,
     "internalName": "FullHDFilmizlesene",
-    "description": "🟢 [TR Doğrudan Açık: https://www.fullhdfilmizlesene.now] FullHDFilmizlesene — fullhdfilmizlesene.now (Türkçe dublaj/altyazılı film arşivi)",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://www.fullhdfilmizlesene.now] FullHDFilmizlesene — fullhdfilmizlesene.now (Türkçe dublaj/altyazılı film arşivi)",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FullHDFilmizlesene.cs3?v=16_b8c346e9",
     "name": "FullHDFilmizlesene"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/HDFilmCehennemi.cs3?v=59_681ebb4b",
+    "status": 1,
+    "version": 59,
+    "name": "HDFilmCehennemi",
+    "internalName": "HDFilmCehennemi",
+    "authors": [
+      "hexated",
+      "keyiflerolsun"
+    ],
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://hdfilmcehennemi.la] Türkiye'nin en hızlı hd film izleme sitesi",
+    "fileSize": 142050,
+    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+    "apiVersion": 1
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/hdfilmcehennemi2.png",
@@ -1216,7 +1237,7 @@
     ],
     "version": 15,
     "internalName": "JetFilmizle",
-    "description": "🟢 [TR Doğrudan Açık: https://jetfilmizle.eu] JetFilmizle — Türkçe dublaj/altyazılı film izle",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://jetfilmizle.eu] JetFilmizle — Türkçe dublaj/altyazılı film izle",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/JetFilmizle.cs3?v=15_68262ee3",
     "name": "JetFilmizle"
   },
@@ -1550,23 +1571,23 @@
     "name": "RoketDizi"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.png",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.com&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190362,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 85721,
     "status": 1,
     "language": "tr",
     "authors": [
-      "F0Rextasy"
+      "MRC"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": 17,
+    "version": 9,
     "internalName": "SelcukFlix",
-    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://selcukflix.app] Selcukflix — Türkçe dublaj & altyazılı film ve dizi arşivi",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SelcukFlix.cs3?v=17_923ad7d9",
+    "description": "🟢 [TR Doğrudan Açık: https://selcukflix.co] SelçukFlix - En yeni ve popüler yerli/yabancı dizi ve filmler.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SelcukFlix.cs3?v=9_8f4ad8a1",
     "name": "SelcukFlix"
   },
   {
@@ -1604,7 +1625,7 @@
     ],
     "version": 17,
     "internalName": "Sezonlukdizi",
-    "description": "🟢 [TR Doğrudan Açık: https://sezonlukdizi.cc] SezonlukDizi — yabancı dizi izle",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://sezonlukdizi.cc] SezonlukDizi — yabancı dizi izle",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Sezonlukdizi.cs3?v=17_88060a8b",
     "name": "Sezonlukdizi"
   },
@@ -1701,7 +1722,7 @@
     ],
     "version": 11,
     "internalName": "Sinemetrik",
-    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://www.sinemetrik.com] Sinemetrik — Türkçe film/dizi platformu (kendi player'ı, TR altyazı)",
+    "description": "🟢 [TR Doğrudan Açık: https://www.sinemetrik.com] Sinemetrik — Türkçe film/dizi platformu (kendi player'ı, TR altyazı)",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Sinemetrik.cs3?v=11_184e05d1",
     "name": "Sinemetrik"
   },
@@ -1841,7 +1862,7 @@
     ],
     "version": 10,
     "internalName": "TrDiziIzle",
-    "description": "🟢 [TR Doğrudan Açık: https://www.trdiziizle.tv] TrDiziIzle — (Türkçe dizi arşivi, son bölümler, IMDb sıralı liste)",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://www.trdiziizle.tv] TrDiziIzle — (Türkçe dizi arşivi, son bölümler, IMDb sıralı liste)",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TrDiziIzle.cs3?v=10_e3b6e903",
     "name": "TrDiziIzle"
   },
@@ -2055,7 +2076,7 @@
     ],
     "version": 13,
     "internalName": "WebteIzle",
-    "description": "🟢 [TR Doğrudan Açık: https://webteizle.info] WebteIzle — Türkçe dublaj/altyazılı film izle",
+    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://webteizle.info] WebteIzle — Türkçe dublaj/altyazılı film izle",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/WebteIzle.cs3?v=13_39aa9ca5",
     "name": "WebteIzle"
   },
