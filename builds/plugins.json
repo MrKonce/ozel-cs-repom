@@ -117,10 +117,10 @@
   {
     "name": "Anizium",
     "internalName": "Anizium",
-    "version": 3,
+    "version": 4,
     "status": 1,
-    "fileSize": 136137,
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Anizium.cs3?v=3_cab08f7b",
+    "fileSize": 136934,
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Anizium.cs3?v=4_dcf79078",
     "description": "🟢 [TR Doğrudan Açık: https://anizium.co] Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
     "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
     "tvTypes": [
@@ -306,25 +306,6 @@
     "name": "ATV"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/belgeselx.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 184471,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Documentary"
-    ],
-    "version": 15,
-    "internalName": "BelgeselX",
-    "description": "🟢 [TR Doğrudan Açık: https://belgeselx.com] BelgeselX — Türkçe belgesel arşivi",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/BelgeselX.cs3?v=15_90515fe1",
-    "name": "BelgeselX"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/birasyadizi.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -366,7 +347,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 296852,
+    "fileSize": 299106,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -375,10 +356,10 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24,
+    "version": 25,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=24_2e0ecae4",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=25_082a76c5",
     "name": "CanliTV"
   },
   {
@@ -746,7 +727,7 @@
     ],
     "version": 21,
     "internalName": "Dizilla",
-    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://dizilla.la] Dizilla — yabancı dizi izle ( mirror'ı)",
+    "description": "🟢 [TR Doğrudan Açık: https://dizilla.la] Dizilla — yabancı dizi izle ( mirror'ı)",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizilla.cs3?v=21_c1ebdb77",
     "name": "Dizilla"
   },
@@ -865,6 +846,26 @@
     "description": "🟢 [TR Doğrudan Açık: https://dramadizilerim1.com] DramaDizilerim — dikey mini dizi & kısa dizi arşivi, Türkçe dublaj/altyazılı",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaDizilerim.cs3?v=18_56728b7e",
     "name": "DramaDizilerim"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=1_9d928db3",
+    "status": 1,
+    "version": 1,
+    "name": "DramaVakti",
+    "internalName": "DramaVakti",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "🟢 [TR Doğrudan Açık: https://dramavakti.com] DramaVakti · Türkçe dublajlı ve altyazılı dikey kısa dizi ve mini drama akışları.",
+    "fileSize": 114170,
+    "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dramavakti.png",
+    "apiVersion": 1
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/filmekseni.png",
@@ -1199,27 +1200,6 @@
     "description": "🟢 [TR Doğrudan Açık: https://izlefilm.net] IzleFilm — Full HD Türkçe dublaj/altyazılı film arşivi",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleFilm.cs3?v=12_fa1e07c9",
     "name": "IzleFilm"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleOyna.cs3?v=3_aaea1ad4",
-    "status": 1,
-    "version": 3,
-    "name": "IzleOyna",
-    "internalName": "IzleOyna",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://www.izleoyna.com] WioKids · IzleOyna çizgi film kaynağı",
-    "fileSize": 109556,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
-    "apiVersion": 1
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/jetfilmizle.png",

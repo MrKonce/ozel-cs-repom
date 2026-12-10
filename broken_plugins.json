@@ -726,6 +726,13 @@
   {
     "name": "DiziPal",
     "internalName": "DiziPal",
+    "source": "BigBullApp",
+    "domain": "https://dizipal1601.com",
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
+  },
+  {
+    "name": "DiziPal",
+    "internalName": "DiziPal",
     "source": "Feroxx Kekik",
     "domain": "https://dizipal1595.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
@@ -735,13 +742,6 @@
     "internalName": "DiziPalOrijinal",
     "source": "MRC Türkçe",
     "domain": "https://dizipal1596.com",
-    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
-  },
-  {
-    "name": "DiziPal",
-    "internalName": "DiziPal",
-    "source": "BigBullApp",
-    "domain": "https://dizipal1601.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
@@ -831,23 +831,30 @@
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
+    "source": "BigBullApp",
+    "domain": "https://belgeselx.com",
+    "reason": "Ölü site elendi (ConnectTimeout)"
+  },
+  {
+    "name": "BelgeselX",
+    "internalName": "BelgeselX",
     "source": "Feroxx Kekik",
     "domain": "https://belgeselx.com",
-    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (ConnectTimeout)"
   },
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
     "source": "MRC Türkçe",
     "domain": "https://belgeselx.com",
-    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (ConnectTimeout)"
   },
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
     "source": "TurkSinema",
     "domain": "https://belgeselx.com",
-    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (ConnectTimeout)"
   },
   {
     "name": "BirAsyaDizi",
@@ -1015,21 +1022,21 @@
     "internalName": "Dizilla",
     "source": "TurkSinema",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "Feroxx Kekik",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "DiziMom",
@@ -1121,13 +1128,6 @@
     "source": "MRC Türkçe",
     "domain": "https://dramadizilerim1.com",
     "reason": "Tekilleştirme: 'DramaDizilerim' (BigBullApp, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "DramaVakti",
-    "internalName": "DramaVakti",
-    "source": "TurkSinema",
-    "domain": "https://dramavakti.com",
-    "reason": "Ölü site elendi (HTTP 503)"
   },
   {
     "name": "FilmIzyon",
@@ -1317,6 +1317,13 @@
     "source": "Feroxx Kekik",
     "domain": "https://diziboxen.help",
     "reason": "Tekilleştirme: 'InatTV' (BigBullApp, TR_OPEN_CF_403) seçildi"
+  },
+  {
+    "name": "IzleOyna",
+    "internalName": "IzleOyna",
+    "source": "TurkSinema",
+    "domain": "https://www.izleoyna.com",
+    "reason": "Ölü site elendi (ConnectionError)"
   },
   {
     "name": "JetFilmizle",
@@ -1652,7 +1659,7 @@
     "internalName": "Wfilmizle",
     "source": "TurkSinema",
     "domain": "https://wfilmizle.pro",
-    "reason": "Ölü site elendi (ReadTimeout)"
+    "reason": "Ölü site elendi (SSLError)"
   },
   {
     "name": "WioSpor",
