@@ -20,25 +20,6 @@
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziPalOriginal.cs3?v=218_4c23ec90"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/aniarsiv.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 180166,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Anime"
-    ],
-    "version": 11,
-    "internalName": "AniArsiv",
-    "description": "🟡 [TR Açık • Cloudflare Korumalı: https://aniarsiv.com] AniArsiv — Türkçe içerik",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/AniArsiv.cs3?v=11_9b086a25",
-    "name": "AniArsiv"
-  },
-  {
     "iconUrl": "https://bigbullapp.github.io/assets/icons/animecix.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -309,7 +290,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/icons/belgeselx.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 191674,
+    "fileSize": 191752,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -318,10 +299,10 @@
     "tvTypes": [
       "Documentary"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "BelgeselX",
     "description": "🟢 [TR Doğrudan Açık: https://belgeselx.com] BelgeselX — Türkçe belgesel arşivi",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/BelgeselX.cs3?v=15_433d55f8",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/BelgeselX.cs3?v=16_3674fad6",
     "name": "BelgeselX"
   },
   {
@@ -559,7 +540,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190816,
+    "fileSize": 199360,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -568,10 +549,10 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "DiziCaN",
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://dizican.cc] DiziCaN — Türkçe içerik",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziCaN.cs3?v=20_d02d687a",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziCaN.cs3?v=21_8bc5f15c",
     "name": "DiziCaN"
   },
   {
@@ -696,7 +677,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 173820,
+    "fileSize": 179169,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -705,10 +686,10 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "Dizilab",
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://dizilab.cc] Dizilab — Türkçe altyazılı/dublajlı yabancı diziler",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizilab.cs3?v=12_89626b88",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizilab.cs3?v=13_57ee20ec",
     "name": "Dizilab"
   },
   {
@@ -1165,7 +1146,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 254865,
+    "fileSize": 255273,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1175,10 +1156,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 19,
+    "version": 20,
     "internalName": "InatTV",
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://sprbox.top] İnatTV — imzalı API üzerinden film, dizi ve yayın platformu katalogları (host: )",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/InatTV.cs3?v=19_febdbb15",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/InatTV.cs3?v=20_47bfdec6",
     "name": "InatTV"
   },
   {
@@ -1304,7 +1285,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/icons/koreanturk.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 175823,
+    "fileSize": 184363,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1313,10 +1294,10 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "KoreanTurk",
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://koreanturk.tv] KoreanTurk — Kore dizileri Türkçe altyazılı",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/KoreanTurk.cs3?v=14_05272ab7",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/KoreanTurk.cs3?v=15_5d19a57c",
     "name": "KoreanTurk"
   },
   {

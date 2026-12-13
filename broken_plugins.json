@@ -761,9 +761,16 @@
   {
     "name": "AniArsiv",
     "internalName": "AniArsiv",
+    "source": "BigBullApp",
+    "domain": "https://aniarsiv.com",
+    "reason": "Ölü site elendi (ReadTimeout)"
+  },
+  {
+    "name": "AniArsiv",
+    "internalName": "AniArsiv",
     "source": "TurkSinema",
     "domain": "https://aniarsiv.com",
-    "reason": "Tekilleştirme: 'AniArsiv' (BigBullApp, TR_OPEN_CF_403) seçildi"
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "AnimeciX",
