@@ -724,13 +724,6 @@
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
-    "name": "DiziPal",
-    "internalName": "DiziPal",
-    "source": "Feroxx Kekik",
-    "domain": "https://dizipal1595.com",
-    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
-  },
-  {
     "name": "DiziPalOrijinal",
     "internalName": "DiziPalOrijinal",
     "source": "MRC Türkçe",
@@ -741,6 +734,13 @@
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "BigBullApp",
+    "domain": "https://dizipal1603.com",
+    "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
+  },
+  {
+    "name": "DiziPal",
+    "internalName": "DiziPal",
+    "source": "Feroxx Kekik",
     "domain": "https://dizipal1603.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
@@ -831,30 +831,23 @@
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
-    "source": "BigBullApp",
-    "domain": "https://belgeselx.com",
-    "reason": "Ölü site elendi (ConnectTimeout)"
-  },
-  {
-    "name": "BelgeselX",
-    "internalName": "BelgeselX",
     "source": "Feroxx Kekik",
     "domain": "https://belgeselx.com",
-    "reason": "Ölü site elendi (ConnectTimeout)"
+    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
     "source": "MRC Türkçe",
     "domain": "https://belgeselx.com",
-    "reason": "Ölü site elendi (ConnectTimeout)"
+    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "BelgeselX",
     "internalName": "BelgeselX",
     "source": "TurkSinema",
     "domain": "https://belgeselx.com",
-    "reason": "Ölü site elendi (ConnectTimeout)"
+    "reason": "Tekilleştirme: 'BelgeselX' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "BirAsyaDizi",
@@ -1231,7 +1224,7 @@
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "source": "Feroxx Kekik",
-    "domain": "https://hdfilmcehennemi.la",
+    "domain": "https://hdfilmcehennemi.nl",
     "reason": "Ölü site elendi (Boş yanıt (1714B))"
   },
   {
@@ -1326,13 +1319,6 @@
     "reason": "Tekilleştirme: 'InatTV' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
-    "name": "IzleOyna",
-    "internalName": "IzleOyna",
-    "source": "TurkSinema",
-    "domain": "https://www.izleoyna.com",
-    "reason": "Ölü site elendi (ConnectionError)"
-  },
-  {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "TurkSinema",
@@ -1408,13 +1394,6 @@
     "source": "TurkSinema",
     "domain": "https://onepacetr.net",
     "reason": "Tekilleştirme: 'Onepacetr' (BigBullApp, TR_OPEN_CF_403) seçildi"
-  },
-  {
-    "name": "OnlineDizi",
-    "internalName": "OnlineDizi",
-    "source": "BigBullApp",
-    "domain": "https://onlinedizi.eu",
-    "reason": "Ölü site elendi (HTTP 500)"
   },
   {
     "name": "OpenAnime",
