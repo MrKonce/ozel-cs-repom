@@ -14,21 +14,22 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Sağlık Raporu & İstatistikler
 
-- 🕒 **Son Güncelleme:** `14.12.2026 - 14:48:38 (TSİ / GMT+3)`
+- 🕒 **Son Güncelleme:** `15.12.2026 - 12:15:35 (TSİ / GMT+3)`
 - 🛰️ **TR Radar Modu:** `globalping_tr_probe`
-- 📦 **Toplam Seçkin Eklenti:** `111` adet
-- 🟢 **TR Doğrudan Açık:** `92` | 🟡 **Cloudflare:** `19` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `0`
-- 🗑️ **Elenen Ölü / Mükerrer Kayıt:** `259` adet ([broken_plugins.json](broken_plugins.json))
+- 📦 **Toplam Seçkin Eklenti:** `112` adet
+- 🟢 **TR Doğrudan Açık:** `91` | 🟡 **Cloudflare:** `20` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `1`
+- 🗑️ **Elenen Ölü / Mükerrer Kayıt:** `256` adet ([broken_plugins.json](broken_plugins.json))
 
 ---
 
 ## 📦 Aktif Eklentiler Listesi
 
-<details open><summary><b>Toplam 111 Eklentiyi Göster</b></summary>
+<details open><summary><b>Toplam 112 Eklentiyi Göster</b></summary>
 
 | Eklenti Adı | TR Erişim Durumu | Tespit Edilen Domain | Kaynak | Sürüm |
 |:---|:---|:---|:---|:---:|
 | **⭐ DiziPal** | 🟢 Doğrudan Açık | `https://dizipal1.rest` | Özel Hızlı Derleme | `v218` |
+| **AniArsiv** | 🟡 Cloudflare | `https://aniarsiv.com` | TurkSinema | `v1` |
 | **AnimeciX** | 🟢 Doğrudan Açık | `https://animecix.tv` | BigBullApp | `v12` |
 | **Animeler** | 🟢 Doğrudan Açık | `https://animeler.live` | BigBullApp | `v17` |
 | **AnimeTR** | 🟢 Doğrudan Açık | `https://animetr.co` | BigBullApp | `v12` |
@@ -38,7 +39,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **AsyaAnimeleri** | 🟢 Doğrudan Açık | `https://asyaanimeleri.top` | BigBullApp | `v23` |
 | **AsyaDizi** | 🟢 Doğrudan Açık | `https://asyadizi.com` | BigBullApp | `v16` |
 | **Asyadizileriizle** | 🟡 Cloudflare | `https://asyadizileriizle.com` | BigBullApp | `v19` |
-| **AsyaFanatikleri** | 🟢 Doğrudan Açık | `https://asyafanatikleri.vip` | BigBullApp | `v16` |
+| **AsyaFanatikleri** | 🟢 Doğrudan Açık | `https://asyafanatikleri.vip` | BigBullApp | `v17` |
 | **AsyaFilmIzle** | 🟡 Cloudflare | `https://asyafilmizle.com` | BigBullApp | `v9` |
 | **AsyaMax** | 🟢 Doğrudan Açık | `https://asyamax.com` | BigBullApp | `v10` |
 | **AsyaWatch** | 🟡 Cloudflare | `https://asyawatch.com` | BigBullApp | `v22` |
@@ -46,12 +47,12 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **BelgeselX** | 🟢 Doğrudan Açık | `https://belgeselx.com` | BigBullApp | `v18` |
 | **BirAsyaDizi** | 🟢 Doğrudan Açık | `https://www.birasyadizi.cx` | BigBullApp | `v18` |
 | **CanliDizi** | 🟢 Doğrudan Açık | `https://canlidizi.sbs` | BigBullApp | `v12` |
-| **CanliTV** | 🟢 Doğrudan Açık | `https://canli.edessatv.com` | BigBullApp | `v27` |
+| **CanliTV** | 🟢 Doğrudan Açık | `https://canli.edessatv.com` | BigBullApp | `v29` |
 | **Cizgimax** | 🟢 Doğrudan Açık | `https://cizgimax.online` | BigBullApp | `v26` |
 | **CizgiSite** | 🟢 Doğrudan Açık | `https://www.cizgi.site` | BigBullApp | `v17` |
 | **CizgiVeDizi** | 🟢 Doğrudan Açık | `https://cizgivedizi.net` | BigBullApp | `v11` |
 | **Ddizi** | 🟢 Doğrudan Açık | `https://www.ddizi.tel` | BigBullApp | `v16` |
-| **DDizimag** | 🟢 Doğrudan Açık | `https://ddizimag2.icu` | BigBullApp | `v11` |
+| **DDizimag** | 🟢 Doğrudan Açık | `https://ddizimag3.live` | BigBullApp | `v12` |
 | **Diziasia** | 🟢 Doğrudan Açık | `https://diziasia.com` | BigBullApp | `v19` |
 | **DiziBal** | 🟢 Doğrudan Açık | `https://dizibal.org` | BigBullApp | `v12` |
 | **DiziBol** | 🟢 Doğrudan Açık | `https://dizibol.org` | BigBullApp | `v8` |
@@ -65,10 +66,10 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **Dizikorea3** | 🟢 Doğrudan Açık | `https://dizikorea3.com` | BigBullApp | `v21` |
 | **Dizilab** | 🟡 Cloudflare | `https://dizilab.cc` | BigBullApp | `v13` |
 | **DiziLife** | 🟢 Doğrudan Açık | `https://dizi89.life` | BigBullApp | `v25` |
-| **Dizilla** | 🟢 Doğrudan Açık | `https://dizilla.la` | BigBullApp | `v23` |
+| **Dizilla** | 🟠 DoH / VPN | `https://dizilla.la` | BigBullApp | `v24` |
 | **DiziMom** | 🟢 Doğrudan Açık | `https://ddizimom.biz` | BigBullApp | `v18` |
 | **DiziPod** | 🟡 Cloudflare | `https://dizipod.com` | BigBullApp | `v18` |
-| **Dizist** | 🟡 Cloudflare | `https://dizist.live` | BigBullApp | `v19` |
+| **Dizist** | 🟡 Cloudflare | `https://dizist.live` | BigBullApp | `v20` |
 | **DiziWatch** | 🟢 Doğrudan Açık | `https://diziwatch.org` | BigBullApp | `v8` |
 | **DiziYou** | 🟡 Cloudflare | `https://www.diziyou.love` | BigBullApp | `v18` |
 | **DMAX** | 🟢 Doğrudan Açık | `https://www.dmax.com.tr` | BigBullApp | `v14` |

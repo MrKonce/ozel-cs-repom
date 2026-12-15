@@ -24,12 +24,6 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "Dizibaba",
-    "internalName": "Dizibaba",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
     "name": "DiziBak",
     "internalName": "DiziBak",
     "source": "BigBullApp",
@@ -38,18 +32,6 @@
   {
     "name": "DiziDad",
     "internalName": "DiziDad",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "Dizifon",
-    "internalName": "Dizifon",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "Dizimanya",
-    "internalName": "Dizimanya",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -66,6 +48,24 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
+    "name": "Dizibaba",
+    "internalName": "Dizibaba",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
+    "name": "Dizifon",
+    "internalName": "Dizifon",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
+    "name": "Dizimanya",
+    "internalName": "Dizimanya",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
     "name": "DramaDunyam",
     "internalName": "DramaDunyam",
     "source": "BigBullApp",
@@ -78,14 +78,14 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmciBaba",
-    "internalName": "FilmciBaba",
+    "name": "FilmDozu",
+    "internalName": "FilmDozu",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmDozu",
-    "internalName": "FilmDozu",
+    "name": "FilmciBaba",
+    "internalName": "FilmciBaba",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -134,12 +134,6 @@
   {
     "name": "MiniDiziIzle",
     "internalName": "MiniDiziIzle",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "P720pizle",
-    "internalName": "P720pizle",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -759,20 +753,6 @@
     "reason": "Ölü site elendi (ConnectionError)"
   },
   {
-    "name": "AniArsiv",
-    "internalName": "AniArsiv",
-    "source": "BigBullApp",
-    "domain": "https://aniarsiv.com",
-    "reason": "Ölü site elendi (ReadTimeout)"
-  },
-  {
-    "name": "AniArsiv",
-    "internalName": "AniArsiv",
-    "source": "TurkSinema",
-    "domain": "https://aniarsiv.com",
-    "reason": "Ölü site elendi (ReadTimeout)"
-  },
-  {
     "name": "AnimeciX",
     "internalName": "AnimeciX",
     "source": "Feroxx Kekik",
@@ -958,7 +938,7 @@
     "name": "DDiziBox",
     "internalName": "DDiziBox",
     "source": "BigBullApp",
-    "domain": "https://ddizibox.org",
+    "domain": "https://ddizibox.icu",
     "reason": "Tekilleştirme: 'DiziboxIzle' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
@@ -1022,21 +1002,21 @@
     "internalName": "Dizilla",
     "source": "TurkSinema",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "Feroxx Kekik",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "DiziMom",
