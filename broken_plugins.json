@@ -570,24 +570,6 @@
     "reason": "Kaynak repoda status=0 (bozuk)"
   },
   {
-    "name": "CizgiMax",
-    "internalName": "CizgiMax",
-    "source": "MRC Türkçe",
-    "reason": "Kaynak repoda status=0 (bozuk)"
-  },
-  {
-    "name": "CizgiVeDizi",
-    "internalName": "CizgiVeDizi",
-    "source": "MRC Türkçe",
-    "reason": "Kaynak repoda status=0 (bozuk)"
-  },
-  {
-    "name": "DiziLife",
-    "internalName": "DiziLife",
-    "source": "MRC Türkçe",
-    "reason": "Kaynak repoda status=0 (bozuk)"
-  },
-  {
     "name": "DiziMag",
     "internalName": "DiziMag",
     "source": "MRC Türkçe",
@@ -598,18 +580,6 @@
     "internalName": "DocumentaryArea",
     "source": "MRC Türkçe",
     "reason": "Yabancı dil filtresi (en)"
-  },
-  {
-    "name": "FilmEkseni",
-    "internalName": "FilmEkseni",
-    "source": "MRC Türkçe",
-    "reason": "Kaynak repoda status=0 (bozuk)"
-  },
-  {
-    "name": "FilmModu",
-    "internalName": "FilmModu",
-    "source": "MRC Türkçe",
-    "reason": "Kaynak repoda status=0 (bozuk)"
   },
   {
     "name": "LoveFilm",
@@ -865,6 +835,13 @@
     "reason": "Tekilleştirme: 'Cizgimax' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
+    "name": "CizgiMax",
+    "internalName": "CizgiMax",
+    "source": "MRC Türkçe",
+    "domain": "https://cizgimax.online",
+    "reason": "Tekilleştirme: 'Cizgimax' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
     "name": "CizgiSite",
     "internalName": "CizgiSite",
     "source": "TurkSinema",
@@ -875,6 +852,13 @@
     "name": "CizgiVeDizi",
     "internalName": "CizgiVeDizi",
     "source": "TurkSinema",
+    "domain": "https://cizgivedizi.net",
+    "reason": "Tekilleştirme: 'CizgiVeDizi' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "CizgiVeDizi",
+    "internalName": "CizgiVeDizi",
+    "source": "MRC Türkçe",
     "domain": "https://cizgivedizi.net",
     "reason": "Tekilleştirme: 'CizgiVeDizi' (BigBullApp, TR_OPEN_200) seçildi"
   },
@@ -998,6 +982,13 @@
     "reason": "Tekilleştirme: 'Dizikorea3' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
+    "name": "DiziLife",
+    "internalName": "DiziLife",
+    "source": "MRC Türkçe",
+    "domain": "https://dizi90.life",
+    "reason": "Tekilleştirme: 'DiziLife' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "TurkSinema",
@@ -1105,9 +1096,16 @@
   {
     "name": "DramaDizilerim",
     "internalName": "DramaDizilerim",
+    "source": "BigBullApp",
+    "domain": "https://dramadizilerim1.com",
+    "reason": "Ölü site elendi (ReadTimeout)"
+  },
+  {
+    "name": "DramaDizilerim",
+    "internalName": "DramaDizilerim",
     "source": "MRC Türkçe",
     "domain": "https://dramadizilerim1.com",
-    "reason": "Tekilleştirme: 'DramaDizilerim' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (ReadTimeout)"
   },
   {
     "name": "DramaVakti",
@@ -1115,6 +1113,13 @@
     "source": "TurkSinema",
     "domain": "https://dramavakti.com",
     "reason": "Tekilleştirme: 'DramaVakti' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "FilmEkseni",
+    "internalName": "FilmEkseni",
+    "source": "MRC Türkçe",
+    "domain": "https://filmekseni.pro",
+    "reason": "Tekilleştirme: 'FilmEkseni' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "FilmIzyon",
@@ -1156,6 +1161,13 @@
     "internalName": "FilmModu",
     "source": "Feroxx Kekik",
     "domain": "https://www.filmmodu.one",
+    "reason": "Tekilleştirme: 'FilmModu' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
+    "name": "FilmModu",
+    "internalName": "FilmModu",
+    "source": "MRC Türkçe",
+    "domain": "https://filmmodu.cc",
     "reason": "Tekilleştirme: 'FilmModu' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {

@@ -368,7 +368,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 316771,
+    "fileSize": 316721,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -377,10 +377,10 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 29,
+    "version": 30,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=29_51650c36",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=30_ee626f53",
     "name": "CanliTV"
   },
   {
@@ -499,10 +499,10 @@
     "name": "Diziasia"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibal.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197555,
+    "fileSize": 197388,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -512,10 +512,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "DiziBal",
     "description": "🟢 [TR Doğrudan Açık: https://dizibal.org] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziBal.cs3?v=12_f272285b",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziBal.cs3?v=13_e71973b3",
     "name": "DiziBal"
   },
   {
@@ -577,10 +577,10 @@
     "name": "DiziCaN"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizicehennemi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201626,
+    "fileSize": 201623,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -591,10 +591,10 @@
       "Movie",
       "Anime"
     ],
-    "version": 9,
+    "version": 11,
     "internalName": "DiziCehennemi",
-    "description": "🟢 [TR Doğrudan Açık: https://dizicehennemi.sbs] Türkçe film, dizi ve anime arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziCehennemi.cs3?v=9_5b2f22a4",
+    "description": "🟢 [TR Doğrudan Açık: https://dizicehennemi2.live] Türkçe film, dizi ve anime arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziCehennemi.cs3?v=11_3640edc5",
     "name": "DiziCehennemi"
   },
   {
@@ -714,10 +714,10 @@
     "name": "Dizilab"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilife.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197275,
+    "fileSize": 197273,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -727,10 +727,10 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "DiziLife",
-    "description": "🟢 [TR Doğrudan Açık: https://dizi89.life] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziLife.cs3?v=25_9cf5b2b5",
+    "description": "🟢 [TR Doğrudan Açık: https://dizi90.life] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziLife.cs3?v=26_9dcb099f",
     "name": "DiziLife"
   },
   {
@@ -869,29 +869,10 @@
     "name": "DMAX"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dramadizilerim.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197160,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "AsianDrama"
-    ],
-    "version": 20,
-    "internalName": "DramaDizilerim",
-    "description": "🟢 [TR Doğrudan Açık: https://dramadizilerim1.com] Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaDizilerim.cs3?v=20_cbd5f48b",
-    "name": "DramaDizilerim"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dramavakti.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 186068,
+    "fileSize": 186983,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -901,10 +882,10 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "DramaVakti",
     "description": "🟢 [TR Doğrudan Açık: https://dramavakti.com] Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=6_f500d7c6",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=7_33e32191",
     "name": "DramaVakti"
   },
   {
@@ -1630,10 +1611,10 @@
     "name": "SeiCode"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/selcukflix.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 207664,
+    "fileSize": 209018,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1643,10 +1624,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 19,
+    "version": 20,
     "internalName": "SelcukFlix",
     "description": "🟡 [TR Açık • Cloudflare Korumalı: https://selcukflix.app] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SelcukFlix.cs3?v=19_732bac0a",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SelcukFlix.cs3?v=20_22866c56",
     "name": "SelcukFlix"
   },
   {
@@ -1708,10 +1689,10 @@
     "name": "ShowTV"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemacx.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 188235,
+    "fileSize": 188218,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1720,10 +1701,10 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "SinemaCX",
     "description": "🟢 [TR Doğrudan Açık: https://sinemacc.com] Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SinemaCX.cs3?v=9_19ef5141",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/SinemaCX.cs3?v=10_a33eb220",
     "name": "SinemaCX"
   },
   {
