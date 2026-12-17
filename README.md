@@ -14,10 +14,10 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Sağlık Raporu & İstatistikler
 
-- 🕒 **Son Güncelleme:** `17.12.2026 - 02:41:10 (TSİ / GMT+3)`
+- 🕒 **Son Güncelleme:** `17.12.2026 - 07:04:34 (TSİ / GMT+3)`
 - 🛰️ **TR Radar Modu:** `globalping_tr_probe`
 - 📦 **Toplam Seçkin Eklenti:** `111` adet
-- 🟢 **TR Doğrudan Açık:** `89` | 🟡 **Cloudflare:** `21` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `1`
+- 🟢 **TR Doğrudan Açık:** `90` | 🟡 **Cloudflare:** `21` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `0`
 - 🗑️ **Elenen Ölü / Mükerrer Kayıt:** `255` adet ([broken_plugins.json](broken_plugins.json))
 
 ---
@@ -65,7 +65,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **Dizikorea3** | 🟢 Doğrudan Açık | `https://dizikorea3.com` | BigBullApp | `v21` |
 | **Dizilab** | 🟡 Cloudflare | `https://dizilab.cc` | BigBullApp | `v13` |
 | **DiziLife** | 🟢 Doğrudan Açık | `https://dizi90.life` | BigBullApp | `v26` |
-| **Dizilla** | 🟠 DoH / VPN | `https://dizilla.la` | BigBullApp | `v24` |
+| **Dizilla** | 🟢 Doğrudan Açık | `https://dizilla.la` | BigBullApp | `v24` |
 | **DiziMom** | 🟢 Doğrudan Açık | `https://ddizimom.biz` | BigBullApp | `v18` |
 | **DiziPod** | 🟡 Cloudflare | `https://dizipod.com` | BigBullApp | `v18` |
 | **Dizist** | 🟡 Cloudflare | `https://dizist.live` | BigBullApp | `v20` |
@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **FullHDFilmizlesene** | 🟢 Doğrudan Açık | `https://www.fullhdfilmizlesene.now` | BigBullApp | `v16` |
 | **HDFilmCehennemi2** | 🟢 Doğrudan Açık | `https://www.hdfilmcehennemi2.biz` | BigBullApp | `v13` |
 | **HDFilmDelisi** | 🟢 Doğrudan Açık | `https://hdfilmdelisi1.com` | BigBullApp | `v15` |
-| **HDFilmIzleInk** | 🟢 Doğrudan Açık | `https://www.hdfilmizle.ink` | TurkSinema | `v11` |
+| **HDFilmizleBest** | 🟢 Doğrudan Açık | `https://www.hdfilmizle.best` | BigBullApp | `v13` |
 | **HintFilmIzle** | 🟢 Doğrudan Açık | `https://www.hintfilmizle.com` | TurkSinema | `v2` |
 | **InatTV** | 🟡 Cloudflare | `https://sprbox.top` | BigBullApp | `v25` |
 | **Izle7** | 🟢 Doğrudan Açık | `https://www.izle7.com` | BigBullApp | `v8` |

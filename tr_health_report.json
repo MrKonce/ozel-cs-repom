@@ -1,11 +1,10 @@
 {
-  "generated_at_utc": "2026-12-16T23:41:10.210447+00:00",
+  "generated_at_utc": "2026-12-17T04:04:34.247346+00:00",
   "radar_mode": "globalping_tr_probe",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 89,
-    "TR_OPEN_CF_403": 21,
-    "BTK_BLOCKED": 1
+    "TR_OPEN_200": 90,
+    "TR_OPEN_CF_403": 21
   },
   "eliminated_or_dedup_count": 255,
   "plugins": [
@@ -71,7 +70,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://asyaanimeleri.top",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "AsyaDizi",
@@ -127,7 +126,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://belgeselx.com",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "BirAsyaDizi",
@@ -183,7 +182,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://cizgivedizi.net",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "Ddizi",
@@ -255,7 +254,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizifilmizle.to",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Dizigecesi",
@@ -271,7 +270,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizigom2.biz",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "Diziizle",
@@ -303,15 +302,15 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizi90.life",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Dizilla",
       "internalName": "Dizilla",
       "source": "BigBullApp",
-      "health": "BTK_BLOCKED",
+      "health": "TR_OPEN_200",
       "domain": "https://dizilla.la",
-      "reason": "TR ISP DPI/Bağlantı Engeli (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "DiziMom",
@@ -474,11 +473,11 @@
       "reason": "Global HTTP 200"
     },
     {
-      "name": "HDFilmIzleInk",
-      "internalName": "HDFilmIzleInk",
-      "source": "TurkSinema",
+      "name": "HDFilmizleBest",
+      "internalName": "HDFilmizleBest",
+      "source": "BigBullApp",
       "health": "TR_OPEN_200",
-      "domain": "https://www.hdfilmizle.ink",
+      "domain": "https://www.hdfilmizle.best",
       "reason": "Global HTTP 200"
     },
     {
@@ -759,7 +758,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://api.sonanime.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "StarTV",

@@ -731,7 +731,7 @@
     ],
     "version": 24,
     "internalName": "Dizilla",
-    "description": "🟠 [BTK/İSS Engelli - DoH/VPN Gerekir: https://dizilla.la] Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🟢 [TR Doğrudan Açık: https://dizilla.la] Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Dizilla.cs3?v=24_b72b8e92",
     "name": "Dizilla"
   },
@@ -1125,26 +1125,24 @@
     "name": "HDFilmDelisi"
   },
   {
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/HDFilmIzleInk.cs3?v=11_b24c5fe8",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 199807,
     "status": 1,
-    "version": 11,
-    "name": "HDFilmIzleInk",
-    "internalName": "HDFilmIzleInk",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "🟢 [TR Doğrudan Açık: https://www.hdfilmizle.ink] HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138310,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
-    "apiVersion": 1
+    "version": 13,
+    "internalName": "HDFilmizleBest",
+    "description": "🟢 [TR Doğrudan Açık: https://www.hdfilmizle.best] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/HDFilmizleBest.cs3?v=13_ef590766",
+    "name": "HDFilmizleBest"
   },
   {
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/HintFilmIzle.cs3?v=2_8441f077",
