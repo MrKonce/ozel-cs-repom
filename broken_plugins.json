@@ -96,12 +96,6 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmizleCH",
-    "internalName": "FilmizleCH",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
     "name": "FilmizleHell",
     "internalName": "FilmizleHell",
     "source": "BigBullApp",
@@ -674,14 +668,14 @@
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "BigBullApp",
-    "domain": "https://dizipal1605.com",
+    "domain": "https://dizipal1606.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
     "name": "DiziPal",
     "internalName": "DiziPal",
     "source": "Feroxx Kekik",
-    "domain": "https://dizipal1605.com",
+    "domain": "https://dizipal1603.com",
     "reason": "Tek çalışan DiziPal seçildi; ek kopya elendi"
   },
   {
@@ -697,6 +691,13 @@
     "source": "TurkSinema",
     "domain": "https://666filmizle.org",
     "reason": "Ölü site elendi (ConnectionError)"
+  },
+  {
+    "name": "AniArsiv",
+    "internalName": "AniArsiv",
+    "source": "TurkSinema",
+    "domain": "https://aniarsiv.com",
+    "reason": "Tekilleştirme: 'AniArsiv' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
     "name": "AnimeciX",
@@ -1056,18 +1057,25 @@
     "reason": "Tekilleştirme: 'DiziYou' (BigBullApp, TR_OPEN_CF_403) seçildi"
   },
   {
+    "name": "DMAX",
+    "internalName": "DMAX",
+    "source": "BigBullApp",
+    "domain": "https://www.dmax.com.tr",
+    "reason": "Ölü site elendi (SSLError)"
+  },
+  {
     "name": "DMax",
     "internalName": "DMax",
     "source": "MRC Türkçe",
     "domain": "https://www.dmax.com.tr",
-    "reason": "Tekilleştirme: 'DMAX' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (SSLError)"
   },
   {
     "name": "Dmax",
     "internalName": "Dmax",
     "source": "TurkSinema",
     "domain": "https://www.dmax.com.tr",
-    "reason": "Tekilleştirme: 'DMAX' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (SSLError)"
   },
   {
     "name": "DramaDizilerim",
@@ -1238,32 +1246,25 @@
     "reason": "Tekilleştirme: 'HDFilmDelisi' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
+    "name": "HDFilmIzleInk",
+    "internalName": "HDFilmIzleInk",
+    "source": "TurkSinema",
+    "domain": "https://www.hdfilmizle.live",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
+  },
+  {
     "name": "HDFilmIzleVip",
     "internalName": "HDFilmIzleVip",
     "source": "TurkSinema",
-    "domain": "https://www.hdfilmizle.ink",
-    "reason": "Tekilleştirme: 'HDFilmIzleInk' (TurkSinema, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "HDFilmDiziIzle",
-    "internalName": "HDFilmDiziIzle",
-    "source": "BigBullApp",
-    "domain": "https://www.hdfilmdiziizle.com",
-    "reason": "Tekilleştirme: 'HDFilmIzleInk' (TurkSinema, TR_OPEN_200) seçildi"
-  },
-  {
-    "name": "HDFilmizleBest",
-    "internalName": "HDFilmizleBest",
-    "source": "BigBullApp",
-    "domain": "https://www.hdfilmizle.best",
-    "reason": "Tekilleştirme: 'HDFilmIzleInk' (TurkSinema, TR_OPEN_200) seçildi"
+    "domain": "https://www.hdfilmizle.live",
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "HDFilmizleBest",
     "internalName": "HDFilmizleBest",
     "source": "TurkSinema",
     "domain": "https://www.hdfilmizle.best",
-    "reason": "Tekilleştirme: 'HDFilmIzleInk' (TurkSinema, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'HDFilmizleBest' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "InatBoxBC",
@@ -1345,16 +1346,9 @@
   {
     "name": "MinikaGO",
     "internalName": "MinikaGO",
-    "source": "BigBullApp",
-    "domain": "https://www.minikago.com.tr",
-    "reason": "Ölü site elendi (HTTP 503)"
-  },
-  {
-    "name": "MinikaGO",
-    "internalName": "MinikaGO",
     "source": "TurkSinema",
     "domain": "https://www.minikago.com.tr",
-    "reason": "Ölü site elendi (HTTP 503)"
+    "reason": "Tekilleştirme: 'MinikaGO' (BigBullApp, TR_OPEN_200) seçildi"
   },
   {
     "name": "NetFilmizle",

@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-17T12:10:53.779090+00:00",
+  "generated_at_utc": "2026-12-17T21:40:32.136635+00:00",
   "radar_mode": "globalping_tr_probe",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 89,
+    "TR_OPEN_200": 90,
     "TR_OPEN_CF_403": 21
   },
-  "eliminated_or_dedup_count": 255,
+  "eliminated_or_dedup_count": 254,
   "plugins": [
     {
       "name": "⭐ DiziPal",
@@ -19,7 +19,7 @@
     {
       "name": "AniArsiv",
       "internalName": "AniArsiv",
-      "source": "TurkSinema",
+      "source": "BigBullApp",
       "health": "TR_OPEN_CF_403",
       "domain": "https://aniarsiv.com",
       "reason": "Cloudflare HTTP 403"
@@ -38,7 +38,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://animeler.live",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "AnimeTR",
@@ -49,12 +49,20 @@
       "reason": "Global HTTP 200"
     },
     {
+      "name": "Animexe",
+      "internalName": "Animexe",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://animexe.com",
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+    },
+    {
       "name": "Anizium",
       "internalName": "Anizium",
       "source": "TurkSinema",
       "health": "TR_OPEN_200",
       "domain": "https://anizium.co",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "Anizm",
@@ -70,7 +78,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://asyaanimeleri.top",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "AsyaDizi",
@@ -126,7 +134,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://belgeselx.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "BirAsyaDizi",
@@ -150,7 +158,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://canli.edessatv.com",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "CizgiDizi",
@@ -214,7 +222,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibal.org",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "DiziBol",
@@ -222,7 +230,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibol.org",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "DiziboxIzle",
@@ -230,7 +238,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://diziboxizle.com",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "DiziCaN",
@@ -254,7 +262,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizifilmizle.to",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Dizigecesi",
@@ -302,7 +310,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizi90.life",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "Dizilla",
@@ -343,14 +351,6 @@
       "health": "TR_OPEN_CF_403",
       "domain": "https://www.diziyou.love",
       "reason": "Cloudflare HTTP 403"
-    },
-    {
-      "name": "DMAX",
-      "internalName": "DMAX",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_200",
-      "domain": "https://www.dmax.com.tr",
-      "reason": "Global HTTP 200"
     },
     {
       "name": "DramaDizilerim",
@@ -465,11 +465,11 @@
       "reason": "Global HTTP 200"
     },
     {
-      "name": "HDFilmIzleInk",
-      "internalName": "HDFilmIzleInk",
-      "source": "TurkSinema",
+      "name": "HDFilmizleBest",
+      "internalName": "HDFilmizleBest",
+      "source": "BigBullApp",
       "health": "TR_OPEN_200",
-      "domain": "https://www.hdfilmizle.ink",
+      "domain": "https://www.hdfilmizle.best",
       "reason": "Global HTTP 200"
     },
     {
@@ -561,6 +561,14 @@
       "reason": "Global HTTP 200"
     },
     {
+      "name": "MinikaGO",
+      "internalName": "MinikaGO",
+      "source": "BigBullApp",
+      "health": "TR_OPEN_200",
+      "domain": "https://www.minikago.com.tr",
+      "reason": "Global HTTP 200"
+    },
+    {
       "name": "NetFilmizle",
       "internalName": "NetFilmizle",
       "source": "BigBullApp",
@@ -614,7 +622,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://api.openani.me",
-      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "PuhuTV",
@@ -638,7 +646,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://a.psrectv80.xyz",
-      "reason": "TR ISP Açık HTTP 301 (Superonline Iletisim Hizmetleri)"
+      "reason": "TR ISP Açık HTTP 301 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "RoketDizi",
