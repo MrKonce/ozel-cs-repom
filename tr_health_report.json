@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-17T04:04:34.247346+00:00",
+  "generated_at_utc": "2026-12-17T12:10:53.779090+00:00",
   "radar_mode": "globalping_tr_probe",
   "active_dizipal": "https://dizipal1.rest",
   "summary": {
-    "TR_OPEN_200": 90,
+    "TR_OPEN_200": 89,
     "TR_OPEN_CF_403": 21
   },
   "eliminated_or_dedup_count": 255,
@@ -30,7 +30,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://animecix.tv",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "Animeler",
@@ -38,7 +38,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://animeler.live",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
     },
     {
       "name": "AnimeTR",
@@ -150,7 +150,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://canli.edessatv.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "CizgiDizi",
@@ -166,7 +166,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://cizgimax.online",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "CizgiSite",
@@ -182,7 +182,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://cizgivedizi.net",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "Ddizi",
@@ -214,7 +214,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibal.org",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
     },
     {
       "name": "DiziBol",
@@ -222,7 +222,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizibol.org",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "DiziboxIzle",
@@ -230,7 +230,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://diziboxizle.com",
-      "reason": "TR ISP Açık HTTP 200 (Netinternet Bilisim Teknolojileri)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "DiziCaN",
@@ -254,7 +254,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizifilmizle.to",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "Dizigecesi",
@@ -302,7 +302,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizi90.life",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "Dizilla",
@@ -310,7 +310,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://dizilla.la",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "DiziMom",
@@ -326,14 +326,6 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_CF_403",
       "domain": "https://dizipod.com",
-      "reason": "Cloudflare HTTP 403"
-    },
-    {
-      "name": "Dizist",
-      "internalName": "Dizist",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_CF_403",
-      "domain": "https://dizist.live",
       "reason": "Cloudflare HTTP 403"
     },
     {
@@ -473,11 +465,11 @@
       "reason": "Global HTTP 200"
     },
     {
-      "name": "HDFilmizleBest",
-      "internalName": "HDFilmizleBest",
-      "source": "BigBullApp",
+      "name": "HDFilmIzleInk",
+      "internalName": "HDFilmIzleInk",
+      "source": "TurkSinema",
       "health": "TR_OPEN_200",
-      "domain": "https://www.hdfilmizle.best",
+      "domain": "https://www.hdfilmizle.ink",
       "reason": "Global HTTP 200"
     },
     {
@@ -569,14 +561,6 @@
       "reason": "Global HTTP 200"
     },
     {
-      "name": "MinikaGO",
-      "internalName": "MinikaGO",
-      "source": "BigBullApp",
-      "health": "TR_OPEN_200",
-      "domain": "https://www.minikago.com.tr",
-      "reason": "Global HTTP 200"
-    },
-    {
       "name": "NetFilmizle",
       "internalName": "NetFilmizle",
       "source": "BigBullApp",
@@ -630,7 +614,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://api.openani.me",
-      "reason": "TR ISP Açık HTTP 200 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 200 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "PuhuTV",
@@ -654,7 +638,7 @@
       "source": "BigBullApp",
       "health": "TR_OPEN_200",
       "domain": "https://a.psrectv80.xyz",
-      "reason": "TR ISP Açık HTTP 301 (Turk Telekomunikasyon Anonim Sirketi)"
+      "reason": "TR ISP Açık HTTP 301 (Superonline Iletisim Hizmetleri)"
     },
     {
       "name": "RoketDizi",
@@ -703,6 +687,14 @@
       "health": "TR_OPEN_200",
       "domain": "https://www.showtv.com.tr",
       "reason": "Global HTTP 200"
+    },
+    {
+      "name": "Sinefy",
+      "internalName": "Sinefy",
+      "source": "MRC Türkçe",
+      "health": "TR_OPEN_CF_403",
+      "domain": "https://www.dizilla.la",
+      "reason": "Cloudflare HTTP 403"
     },
     {
       "name": "SinemaCX",
