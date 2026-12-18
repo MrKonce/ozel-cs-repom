@@ -970,21 +970,21 @@
     "internalName": "Dizilla",
     "source": "TurkSinema",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "Feroxx Kekik",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "Dizilla",
     "internalName": "Dizilla",
     "source": "MRC Türkçe",
     "domain": "https://dizilla.la",
-    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Tekilleştirme: 'Dizilla' (BigBullApp, BTK_BLOCKED) seçildi"
   },
   {
     "name": "DiziMom",
@@ -1650,13 +1650,6 @@
     "source": "TurkSinema",
     "domain": "https://ybncidizi.com",
     "reason": "Tekilleştirme: 'Yabancidizi' (BigBullApp, TR_OPEN_CF_403) seçildi"
-  },
-  {
-    "name": "Dizist",
-    "internalName": "Dizist",
-    "source": "BigBullApp",
-    "domain": "https://dizilla.la",
-    "reason": "Aynı domain (https://dizilla.la) daha yüksek puanlı başka bir eklenti tarafından alındı"
   },
   {
     "name": "DiziRella",
