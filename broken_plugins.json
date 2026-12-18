@@ -24,6 +24,12 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
+    "name": "Dizibaba",
+    "internalName": "Dizibaba",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
     "name": "DiziBak",
     "internalName": "DiziBak",
     "source": "BigBullApp",
@@ -32,24 +38,6 @@
   {
     "name": "DiziDad",
     "internalName": "DiziDad",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "DiziRoll",
-    "internalName": "DiziRoll",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "DiziSol",
-    "internalName": "DiziSol",
-    "source": "BigBullApp",
-    "reason": "Spam/bahis/düşük kalite filtresi"
-  },
-  {
-    "name": "Dizibaba",
-    "internalName": "Dizibaba",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -66,6 +54,18 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
+    "name": "DiziRoll",
+    "internalName": "DiziRoll",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
+    "name": "DiziSol",
+    "internalName": "DiziSol",
+    "source": "BigBullApp",
+    "reason": "Spam/bahis/düşük kalite filtresi"
+  },
+  {
     "name": "DramaDunyam",
     "internalName": "DramaDunyam",
     "source": "BigBullApp",
@@ -78,14 +78,14 @@
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmDozu",
-    "internalName": "FilmDozu",
+    "name": "FilmciBaba",
+    "internalName": "FilmciBaba",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
   {
-    "name": "FilmciBaba",
-    "internalName": "FilmciBaba",
+    "name": "FilmDozu",
+    "internalName": "FilmDozu",
     "source": "BigBullApp",
     "reason": "Spam/bahis/düşük kalite filtresi"
   },
@@ -1290,23 +1290,30 @@
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
+    "source": "BigBullApp",
+    "domain": "https://jetfilmizle.uk",
+    "reason": "Ölü site elendi (HTTP 404)"
+  },
+  {
+    "name": "JetFilmizle",
+    "internalName": "JetFilmizle",
     "source": "TurkSinema",
     "domain": "https://jetfilmizle.eu",
-    "reason": "Tekilleştirme: 'JetFilmizle' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (HTTP 404)"
   },
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "Feroxx Kekik",
     "domain": "https://jetfilmizle.eu",
-    "reason": "Tekilleştirme: 'JetFilmizle' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (HTTP 404)"
   },
   {
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "source": "MRC Türkçe",
     "domain": "https://jetfilmizle.app",
-    "reason": "Tekilleştirme: 'JetFilmizle' (BigBullApp, TR_OPEN_200) seçildi"
+    "reason": "Ölü site elendi (HTTP 404)"
   },
   {
     "name": "KanalD",
