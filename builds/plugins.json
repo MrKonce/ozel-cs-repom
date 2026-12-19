@@ -467,6 +467,26 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 198060,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DDiziBox",
+    "description": "🟢 [TR Doğrudan Açık: https://ddizibox.icu] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DDiziBox.cs3?v=8_ab1140ae",
+    "name": "DDiziBox"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
     "fileSize": 197862,
     "status": 1,
     "language": "tr",
@@ -540,25 +560,6 @@
     "description": "🟢 [TR Doğrudan Açık: https://dizibol.org] Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziBol.cs3?v=9_77a18e8f",
     "name": "DiziBol"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 200892,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "version": 20,
-    "internalName": "DiziboxIzle",
-    "description": "🟢 [TR Doğrudan Açık: https://diziboxizle.com] Türkçe altyazılı yabancı dizi arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziboxIzle.cs3?v=20_e2f1d810",
-    "name": "DiziboxIzle"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
@@ -966,25 +967,6 @@
     "description": "🟢 [TR Doğrudan Açık: https://filmkovasi.co] Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FilmKovasi.cs3?v=18_5c04ce29",
     "name": "FilmKovasi"
-  },
-  {
-    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 200206,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "F0Rextasy"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": 13,
-    "internalName": "FilmMakinesi2",
-    "description": "🟢 [TR Doğrudan Açık: https://filmmakinesi.co] Türkçe dublaj ve altyazılı film arşivi.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FilmMakinesi2.cs3?v=13_545dab93",
-    "name": "FilmMakinesi2"
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
