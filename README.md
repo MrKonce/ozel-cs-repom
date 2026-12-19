@@ -14,10 +14,10 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 
 ## 📊 Sağlık Raporu & İstatistikler
 
-- 🕒 **Son Güncelleme:** `19.12.2026 - 00:29:28 (TSİ / GMT+3)`
+- 🕒 **Son Güncelleme:** `19.12.2026 - 06:21:24 (TSİ / GMT+3)`
 - 🛰️ **TR Radar Modu:** `globalping_tr_probe`
 - 📦 **Toplam Seçkin Eklenti:** `111` adet
-- 🟢 **TR Doğrudan Açık:** `87` | 🟡 **Cloudflare:** `22` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `2`
+- 🟢 **TR Doğrudan Açık:** `89` | 🟡 **Cloudflare:** `21` | 🔵 **Dinamik:** `0` | 🟠 **DoH/VPN:** `1`
 - 🗑️ **Elenen Ölü / Mükerrer Kayıt:** `254` adet ([broken_plugins.json](broken_plugins.json))
 
 ---
@@ -66,14 +66,13 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **Dizikorea3** | 🟢 Doğrudan Açık | `https://dizikorea3.com` | BigBullApp | `v22` |
 | **Dizilab** | 🟡 Cloudflare | `https://dizilab.cc` | BigBullApp | `v15` |
 | **DiziLife** | 🟠 DoH / VPN | `https://dizi90.life` | BigBullApp | `v27` |
-| **Dizilla** | 🟠 DoH / VPN | `https://dizilla.la` | BigBullApp | `v27` |
+| **Dizilla** | 🟢 Doğrudan Açık | `https://dizilla.la` | BigBullApp | `v27` |
 | **DiziMom** | 🟢 Doğrudan Açık | `https://ddizimom.biz` | BigBullApp | `v19` |
 | **DiziPod** | 🟡 Cloudflare | `https://dizipod.com` | BigBullApp | `v18` |
-| **Dizist** | 🟡 Cloudflare | `https://dizist.live` | BigBullApp | `v24` |
 | **DiziWatch** | 🟢 Doğrudan Açık | `https://diziwatch.org` | BigBullApp | `v9` |
 | **DiziYou** | 🟡 Cloudflare | `https://www.diziyou.love` | BigBullApp | `v18` |
 | **DramaDizilerim** | 🟢 Doğrudan Açık | `https://dramadizilerim1.com` | BigBullApp | `v20` |
-| **DramaVakti** | 🟢 Doğrudan Açık | `https://dramavakti.com` | BigBullApp | `v9` |
+| **DramaVakti** | 🟢 Doğrudan Açık | `https://dramavakti.com` | BigBullApp | `v10` |
 | **FilmEkseni** | 🟢 Doğrudan Açık | `https://filmekseni.pro` | BigBullApp | `v13` |
 | **FilmiFullizle** | 🟢 Doğrudan Açık | `https://www.filmifullizle.news` | BigBullApp | `v9` |
 | **Filmizle** | 🟢 Doğrudan Açık | `https://hdfilmizle.biz` | BigBullApp | `v9` |
@@ -114,7 +113,7 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **SelcukFlix** | 🟡 Cloudflare | `https://selcukflix.app` | BigBullApp | `v21` |
 | **SetFilmIzle** | 🟢 Doğrudan Açık | `https://www.setfilmizle.ltd` | BigBullApp | `v17` |
 | **Sezonlukdizi** | 🟢 Doğrudan Açık | `https://sezonlukdizi.cc` | BigBullApp | `v20` |
-| **ShowTV** | 🟢 Doğrudan Açık | `https://www.showtv.com.tr` | BigBullApp | `v11` |
+| **ShowTV** | 🟢 Doğrudan Açık | `https://www.showtv.com.tr` | BigBullApp | `v12` |
 | **Sinefy** | 🟡 Cloudflare | `https://www.dizilla.la` | MRC Türkçe | `v6` |
 | **SinemaCX** | 🟢 Doğrudan Açık | `https://sinemacc.com` | BigBullApp | `v12` |
 | **SinemaIzle** | 🟢 Doğrudan Açık | `https://sinemaizle.org` | BigBullApp | `v9` |
@@ -127,9 +126,10 @@ https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/repo.json
 | **TLCtr** | 🟢 Doğrudan Açık | `https://www.tlctv.com.tr` | BigBullApp | `v18` |
 | **TRanimaci** | 🟡 Cloudflare | `https://tranimaci.com` | Feroxx Kekik | `v19` |
 | **TrDiziIzle** | 🟢 Doğrudan Açık | `https://www.trdiziizle.tv` | BigBullApp | `v13` |
-| **TRT1** | 🟢 Doğrudan Açık | `https://www.trt1.com.tr` | BigBullApp | `v11` |
+| **TRT1** | 🟢 Doğrudan Açık | `https://www.trt1.com.tr` | BigBullApp | `v12` |
 | **TurkAnimeTV** | 🟢 Doğrudan Açık | `https://turkanime.live` | BigBullApp | `v7` |
 | **TurkceCizgiFilmArsivi** | 🟢 Doğrudan Açık | `https://turkcecizgifilmarsivi.online` | BigBullApp | `v9` |
+| **TurkceDizi** | 🟢 Doğrudan Açık | `https://turkcedizi.com` | BigBullApp | `v20` |
 | **TV2** | 🟢 Doğrudan Açık | `https://www.tv2.com.tr` | BigBullApp | `v8` |
 | **TV8** | 🟢 Doğrudan Açık | `https://www.tv8.com.tr` | BigBullApp | `v16` |
 | **TvDiziler** | 🟢 Doğrudan Açık | `https://tvdiziler.tv` | BigBullApp | `v8` |
